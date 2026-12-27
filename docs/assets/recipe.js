@@ -1,7 +1,7 @@
 // Draws a recipe page from recipes.js. The address decides which recipe.
 (()=>{
 const slug=location.pathname.split('/').filter(Boolean).pop(),R=RECIPES.find(r=>r.slug===slug);
-const others=RECIPES.filter(r=>r!==R&&shown(r)),k=RECIPES.indexOf(R),next=others.find(r=>RECIPES.indexOf(r)>k)||others[0];
+const others=RECIPES.filter(r=>r!==R&&!r.hide&&shown(r)),k=RECIPES.indexOf(R),next=others.find(r=>RECIPES.indexOf(r)>k)||others[0];
 const blank=(t,c='')=>`<span class="blank ${c}">${t}</span>`;
 let last=R.color;const used=n=>last=[...n].find(c=>c!==last); // two of the same color never touch
 const fr=['blueberry','orange','kiwi','dragonfruit','watermelon','tomato'];
