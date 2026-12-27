@@ -1,6 +1,0 @@
-{
-  "name": "the-health-clean",
-  "private": true,
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=20" }
-}
