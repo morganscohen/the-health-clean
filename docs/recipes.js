@@ -1,0 +1,50 @@
+window.RECIPES=[
+ {
+  "slug": "colorful-cookies",
+  "name": "Colorful cookies",
+  "line": "Zero gluten. Zero dairy. 100% color + joy.",
+  "fruit": "orange",
+  "photo": "cookies",
+  "spot": "50% 50%",
+  "alt": "A big cookie full of chocolate and colorful pieces",
+  "intro": "",
+  "time": "",
+  "makes": "",
+  "ingredients": [],
+  "steps": [],
+  "video": "",
+  "ready": false
+ },
+ {
+  "slug": "smoothies-in-fruit-bowls",
+  "name": "Smoothies in fruit bowls",
+  "line": "Only accepting smoothies in bowls made from fruit from now on.",
+  "fruit": "dragonfruit",
+  "photo": "bowl",
+  "spot": "22% 50%",
+  "alt": "A smoothie in a watermelon bowl with blueberries and mango",
+  "intro": "",
+  "time": "",
+  "makes": "",
+  "ingredients": [],
+  "steps": [],
+  "video": "",
+  "ready": false
+ },
+ {
+  "slug": "yogurt-bites",
+  "name": "Yogurt bites",
+  "line": "Easy 4 ingredient protein yogurt bites.",
+  "fruit": "blueberry",
+  "photo": "bites",
+  "spot": "50% 38%",
+  "alt": "Two hands opening a chocolate yogurt bite with peanuts on top",
+  "intro": "",
+  "time": "",
+  "makes": "",
+  "ingredients": [],
+  "steps": [],
+  "video": "",
+  "ready": false
+ }
+];

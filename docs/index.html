@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Health Clean</title>
+<meta name="description" content="Gluten and dairy-free recipes full of color, from Morgan, the Queen of Clean."><link rel="canonical" href="https://thehealthclean.com/"><link rel="icon" href="/assets/share/icon.png"><link rel="apple-touch-icon" href="/assets/share/icon.png">
+<meta property="og:url" content="https://thehealthclean.com/"><meta property="og:title" content="The Health Clean"><meta property="og:description" content="Good food deserves a crown."><meta property="og:image" content="https://thehealthclean.com/assets/share/home.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/brand.css"><link rel="stylesheet" href="/assets/site.css">
+<style>
+.hero{min-height:min(88svh,640px);display:flex;flex-direction:column;overflow:hidden}
+.mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,3.4svh,30px);padding:6px 24px 40px;text-align:center}
+.crown{position:relative;width:min(58vw,38svh,300px)}.crown>svg{width:100%;height:auto}
+.crown button{position:absolute;width:18.75%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%}
+.crown button svg{width:100%;height:100%;animation:bob 4.8s infinite;transition:scale .25s}.crown button:hover svg{scale:1.16}
+.crown button:nth-of-type(2) svg{animation-delay:.35s}.crown button:nth-of-type(3) svg{animation-delay:.7s}.crown button:nth-of-type(4) svg{animation-delay:1.05s}
+@keyframes bob{0%,22%,100%{transform:none}7%{transform:translateY(-17%) rotate(-10deg)}14%{transform:translateY(3%) rotate(4deg)}}
+.mid p{font-size:16px;font-weight:700;margin-top:10px}
+.peek{position:fixed;inset:0;z-index:5;overflow:auto;clip-path:circle(0 at var(--x) var(--y));visibility:hidden;transition:clip-path .65s cubic-bezier(.6,0,.2,1),visibility 0s .65s}
+.peek.open{clip-path:circle(150vmax at var(--x) var(--y));visibility:visible;transition:clip-path .65s cubic-bezier(.6,0,.2,1)}
+.peek .in{min-height:100%;display:flex;flex-direction:column;padding-bottom:28px}
+.peek .back{font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px;font-size:16px}
+.peek .show{flex:1;display:grid;align-content:center;gap:26px}.peek h2{font-size:clamp(28px,8vw,40px)}.peek h2.long{font-size:clamp(25px,7vw,36px)}
+.peek .plate{width:min(56vw,32svh);margin:0}
+.list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}.list a{text-decoration:none;display:block}
+.list .ring{display:block;border-radius:50%;padding:5px;transition:transform .35s}.list a:hover .ring{transform:rotate(-4deg)}.list h3{margin-top:10px;text-align:center;font-size:clamp(12px,3.5vw,19px);line-height:1.08}
+@media(min-width:820px){.list{grid-template-columns:repeat(3,190px);gap:56px;justify-content:center}#recipes h2{text-align:center}
+.peek .show{grid-template-columns:auto auto;justify-content:center;gap:18px 64px}.peek .show>div:first-child{max-width:420px;align-self:end}.peek .plate{width:min(280px,46svh);grid-column:2;grid-row:1/span 2}.peek .show>div:last-child{grid-column:1}.peek .ask>div:first-child{align-self:center}}
+</style>
+<body><main id="page"></main><div id="peek"></div>
+<script src="/recipes.js"></script><script src="/assets/drawings.js"></script><script src="/assets/site.js"></script><script src="/assets/seeds.js"></script>
+<script>
+const by=f=>f==='kiwi'?null:RECIPES.findLast(r=>r.fruit===f&&shown(r))||RECIPES.findLast(r=>r.fruit===f); // the newest recipe with that fruit; the kiwi always asks what to make next
+$('#page').innerHTML=`<section class="hero water"><div class="in bar"><a href="#recipes">Recipes</a><a href="${IG}">Instagram</a></div>
+<div class="mid"><div class="crown">${HC.crown(640,{body:HC.C.coconut}).replace(/<g transform="translate[\s\S]*$/,'</svg>')}${HC.TIPS.map(([x,y,n,r])=>`<button data-f="${n}" style="left:${x/6.4}%;top:${y/5.9}%" aria-label="${by(n)?safe(by(n).name):'What should I make next?'}">${HC.icon(n,60).replace('<svg ','<svg ')}</button>`).join('')}</div>
+<div><h1>Good food deserves a crown.</h1><p>Pick a fruit.</p></div></div></section>
+<section class="sec coconut" id="recipes"><div class="in"><h2>All the recipes</h2><div class="list">${RECIPES.map(r=>`<a ${shown(r)?`href="${link(r)}"`:''}><span class="ring ${r.color}">${plate(r)}</span><h3>${safe(r.name)}</h3>${shown(r)?'':'<p class="soon" style="text-align:center">Coming soon</p>'}</a>`).join('')}</div></div></section>
+${ask('kiwi')}${queen('dragon')}${foot('blueberry',HC.C.mango)}`;
+$('#peek').innerHTML=HC.TIPS.map(([, ,n])=>{const r=by(n);return `<div class="peek ${r?r.color:'kiwi'}" id="p-${n}" role="dialog" aria-modal="true" aria-label="${r?safe(r.name):'What should I make next?'}" inert><div class="in"><div class="bar"><button class="back">Pick another fruit</button></div>${r?`<div class="show"><div><h2 class="${(r.line||r.name).length>45?'long':''}">${pretty(r.line||r.name)}</h2></div>${plate(r)}<div>${shown(r)?`<a class="btn" href="${link(r)}">Get the recipe</a>`:'<p class="soon">Recipe coming soon</p>'}</div></div>`:`<div class="show ask" style="grid-template-columns:1fr"><div><h2>What should I make next?</h2>${foods()}</div></div>`}</div></div>`}).join('');
+let from;const shut=()=>{const o=$('.peek.open');if(!o)return;o.classList.remove('open');o.inert=true;$('#page').inert=false;document.body.style.overflow='';from?.focus({preventScroll:true});};
+$$('.crown button').forEach(b=>b.onclick=()=>{const q=b.getBoundingClientRect(),p=$('#p-'+b.dataset.f);p.style.setProperty('--x',q.x+q.width/2+'px');p.style.setProperty('--y',q.y+q.height/2+'px');p.offsetWidth;from=b;p.inert=false;p.classList.add('open');$('#page').inert=true;document.body.style.overflow='hidden';$('.back',p).focus({preventScroll:true});});
+$$('.back').forEach(b=>b.onclick=shut);addEventListener('keydown',e=>e.key==='Escape'&&shut());
+</script></body></html>

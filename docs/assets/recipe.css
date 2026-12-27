@@ -1,0 +1,15 @@
+.rhero{overflow:hidden}.rhero .in.show{display:grid;gap:16px;padding-bottom:40px}.rhero .line{font-size:16px;font-weight:600;max-width:22em}
+.rhero .plate{width:210px;margin:4px 0}
+.facts{display:flex;gap:14px;flex-wrap:wrap}.facts>div{font-weight:700}
+.blank{display:block;border:2px dashed currentColor;border-radius:12px;padding:8px 12px;font-weight:600;font-size:15px}
+.facts .blank{padding:7px 12px;font-size:14px}
+.intro{font-size:17px;margin-bottom:32px;max-width:30em}
+.ings{list-style:none;padding:0;margin-top:26px;display:grid;gap:12px;max-width:640px}.ings label{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:center;cursor:pointer;font-size:16px;font-weight:600}
+.ings input{position:absolute;opacity:0}.ings i{width:30px;height:30px;border-radius:50%;border:2px solid var(--blueberry);display:grid;place-items:center}.ings i svg{width:31px;height:31px;scale:0;transition:scale .3s cubic-bezier(.3,1.7,.5,1)}
+.ings input:checked+i{border-color:transparent}.ings input:checked+i svg{scale:1}.ings input:checked~span{opacity:.55}.ings input:focus-visible+i{outline:3px solid var(--watermelon);outline-offset:3px}
+.steps{list-style:none;padding:0;margin-top:26px;display:grid;gap:18px;max-width:600px}.steps li{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;font-size:16px;font-weight:600}.steps b{font:400 34px/1 Shrikhand}
+.watch .in{display:grid;gap:28px}.film{width:190px;aspect-ratio:9/16;margin:0;border-radius:18px;object-fit:cover}.film.blank{display:grid;place-items:center;text-align:center;border-radius:18px;border-width:2px;padding:28px}
+.more .in{display:grid;gap:26px}.more .plate{width:180px}
+.share{margin-top:18px;display:flex;gap:20px;align-items:center;font-weight:700}
+@media(min-width:820px){.rhero .in.show{grid-template-columns:auto auto;justify-content:start;align-items:center;gap:12px 90px;padding:14px 0 48px}.rhero .plate{width:290px;grid-column:2;grid-row:1/span 4}.rhero .in.show>:not(.plate){grid-column:1}.rhero h1{align-self:end}.rhero .share{align-self:start}
+.ings{grid-template-columns:1fr 1fr;gap:14px 40px;max-width:none}.watch .in,.more .in{grid-template-columns:auto auto;justify-content:start;align-items:center;gap:80px}}
