@@ -171,8 +171,8 @@ window.RECIPES=[
   "book": 67
  },
  {
-  "slug": "doughnuts-with-oat-cream-icing",
-  "name": "Doughnuts with oat cream icing",
+  "slug": "gluten-free-glazed-donuts",
+  "name": "Gluten-free glazed donuts",
   "line": "",
   "fruit": "dragonfruit",
   "icon": "doughnut",
@@ -182,26 +182,29 @@ window.RECIPES=[
   "alt": "A pile of glazed doughnuts",
   "intro": "",
   "time": "",
-  "makes": "6 iced doughnuts",
+  "makes": "About 12 donuts",
   "ingredients": [
-   "6 cooled doughnuts",
-   "⅓ cup cold oat whipping cream",
-   "1–2 tbsp maple syrup or honey",
-   "1 tsp vanilla extract",
-   "Pinch of sea salt",
-   "1 tsp arrowroot starch, only if the icing splits"
+   "1½ cups Simple Mills almond flour pancake and waffle mix",
+   "2 eggs",
+   "2 tbsp avocado oil",
+   "3 tbsp unsweetened almond milk",
+   "For the glaze • 1 can oat whipping cream",
+   "Vanilla bean paste, to taste",
+   "Maple sugar, to taste"
   ],
   "steps": [
-   "Beat the cold oat cream until slightly thickened. Add the syrup, vanilla and salt and beat just until fluffy.",
-   "If the icing splits, whisk the arrowroot into a spoonful of the cold icing. Return it to the rest and whisk over low heat until thickened, about 2–4 minutes. Avoid boiling. Cool completely.",
-   "Chill the icing for 10–15 minutes. Spread on cooled doughnuts."
+   "Heat the oven to 350°F.",
+   "Whisk the eggs in a large bowl. Whisk in the avocado oil and almond milk.",
+   "Add the pancake mix and stir until the batter is smooth.",
+   "Pour the batter into silicone donut molds. Bake until golden and a toothpick comes out clean.",
+   "For the glaze, beat the oat whipping cream, vanilla bean paste and maple sugar with a hand mixer until you have a smooth glaze.",
+   "Dip the donuts in the glaze."
   ],
-  "shop": [
-   "Whole Foods Market · oat whipping cream, vanilla and plain doughnuts"
-  ],
+  "shop": [],
   "video": "",
   "ready": true,
-  "book": 95
+  "book": 95,
+  "hide": false
  },
  {
   "slug": "egg-and-bacon-potato-boat",

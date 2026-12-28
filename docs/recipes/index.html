@@ -1,5 +1,5 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>All the recipes, The Health Clean</title>
-<meta name="description" content="Every recipe in Morgan’s recipe box, from breakfast to ice cream."><link rel="canonical" href="https://thehealthclean.com/recipes/"><link rel="icon" href="/assets/share/icon.png"><link rel="apple-touch-icon" href="/assets/share/icon.png">
+<meta name="description" content="Every recipe in Morgan’s recipe box, from breakfast to ice cream."><link rel="canonical" href="https://thehealthclean.com/recipes/"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/png" sizes="512x512" href="/assets/share/crown-icon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:url" content="https://thehealthclean.com/recipes/"><meta property="og:title" content="All the recipes"><meta property="og:description" content="Every recipe in Morgan’s recipe box, from breakfast to ice cream."><meta property="og:image" content="https://thehealthclean.com/assets/share/home.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/assets/brand.css"><link rel="stylesheet" href="/assets/site.css">
 <style>
@@ -17,19 +17,19 @@
 <body><main id="page"></main>
 <script src="/words.js"></script><script src="/recipes.js"></script><script src="/assets/drawings.js"></script><script src="/assets/site.js"></script><script src="/assets/count.js"></script>
 <script>
-const LIST=RECIPES.filter(r=>!r.hide&&shown(r)),SHORT={breakfast:'Breakfast',sandwiches:'Lunch',mains:'Dinner',vegetables:'Veggies',baking:'Baking',cookies:'Cookies',chocolate:'Chocolate',frozen:'Ice cream'};
-const row=r=>`<li><a href="${link(r)}">${r.photo?`<img src="/assets/photos/${r.photo}.webp" alt="" loading="lazy" style="object-position:${r.spot||'50% 50%'}">`:`<i>${HC.icon(r.icon||r.fruit,60)}</i>`}<span>${tidy(r.name)}</span></a></li>`;
+const LIST=RECIPES.filter(r=>!r.hide),SHORT={breakfast:'Breakfast',sandwiches:'Lunch',mains:'Dinner',vegetables:'Veggies',baking:'Baking',cookies:'Cookies',chocolate:'Chocolate',frozen:'Ice cream'};
+const row=r=>`<li><a href="${link(r)}">${r.photo?`<img src="/assets/photos/${r.photo}.webp" alt="" loading="lazy" style="object-position:${r.spot||'50% 50%'}">`:`<i>${HC.icon(r.icon||r.fruit,60)}</i>`}<span>${tidy(r.name)}${r.ready?'':'<br><small>Coming soon</small>'}</span></a></li>`;
 const parts=CHAPTERS.map(([id,name,color,icon])=>({id,name,color,icon,all:LIST.filter(r=>(CHAPTERS.some(c=>c[0]===r.chapter)?r.chapter:'breakfast')===id)})).filter(p=>p.all.length);
 $('#page').innerHTML=`<section class="water top"><div class="in"><div class="bar">${logo(HC.C.coconut)}<nav><a href="${IG}">Instagram</a></nav></div><div class="mid"><h1>${tidy(WORDS.recipesTitle)}</h1>
-<input class="find" id="find" type="search" placeholder="Search ${LIST.length} recipes" aria-label="Search the recipes" autocomplete="off" enterkeyhint="search">
+<input class="find" id="find" type="search" placeholder="Search ${LIST.filter(r=>r.ready).length} recipes" aria-label="Search the recipes" autocomplete="off" enterkeyhint="search">
 <nav class="parts" aria-label="Parts of the recipe box">${parts.map(p=>`<a href="#${p.id}"><i>${HC.icon(p.icon,60)}</i>${SHORT[p.id]}</a>`).join('')}</nav></div></div></section>
 <section class="sec coconut" id="found" aria-live="polite" hidden><div class="in"></div></section>
-<div id="parts">${parts.map(p=>{const pics=p.all.filter(r=>r.photo),rest=p.all.filter(r=>!r.photo);return `<section class="sec part ${p.color}" id="${p.id}"><div class="in"><h2>${tidy(p.name)}</h2>${pics.length?`<div class="list n${pics.length}">${pics.map(r=>`<a href="${link(r)}"><span class="ring ${p.color==='coconut'?'blueberry':'coconut'}">${plate(r,'loading="lazy"')}</span><h3>${safe(r.name)}</h3></a>`).join('')}</div>`:''}${rest.length?`<ul class="rows">${rest.map(row).join('')}</ul>`:''}</div></section>`;}).join('')}</div>${foot('mango',HC.C.coconut)}`;
+<div id="parts">${parts.map(p=>{const pics=p.all.filter(r=>r.photo),rest=p.all.filter(r=>!r.photo);return `<section class="sec part ${p.color}" id="${p.id}"><div class="in"><h2>${tidy(p.name)}</h2>${pics.length?`<div class="list n${pics.length}">${pics.map(r=>`<a href="${link(r)}"><span class="ring ${p.color==='coconut'?'blueberry':'coconut'}">${plate(r,'loading="lazy"')}</span><h3>${safe(r.name)}</h3>${r.ready?'':'<p class="soon" style="text-align:center">Coming soon</p>'}</a>`).join('')}</div>`:''}${rest.length?`<ul class="rows">${rest.map(row).join('')}</ul>`:''}</div></section>`;}).join('')}</div>${foot('mango',HC.C.coconut)}`;
 // Search looks at the name first, then what is in it
 const plain=s=>String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[’']/g,''),BOOK=LIST.map(r=>[r,plain(r.name),plain(r.ingredients.join(' '))]);
 const find=()=>{const q=plain($('#find').value).split(/\s+/).filter(Boolean),on=q.length>0;$('#found').hidden=!on;$('#parts').hidden=on;if(!on)return;
  const has=(t,w)=>(' '+t.replace(/[^a-z0-9]+/g,' ')).includes(' '+w),a=BOOK.filter(b=>q.every(w=>has(b[1],w))),b=BOOK.filter(x=>!a.includes(x)&&q.every(w=>has(x[1],w)||has(x[2],w))),l=[...a,...b].map(x=>x[0]);
  $('#found .in').innerHTML=l.length?`<h2 style="text-align:center">${l.length===1?'One recipe':l.length+' recipes'}</h2><ul class="rows">${l.map(row).join('')}</ul>`:`<h2 style="text-align:center">Not yet.</h2><p class="none"><a href="${IG}">Ask me to make it on Instagram</a></p>`;};
 $('#find').oninput=find;$('.parts').onclick=()=>{$('#find').value='';find();};if($('#find').value)find();
-if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior:'instant'});
 </script></body></html>
