@@ -17,20 +17,20 @@
 .peek .back{font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px;font-size:16px}
 .peek .show{flex:1;display:grid;align-content:center;gap:26px}.peek h2{font-size:clamp(28px,8vw,40px)}.peek h2.long{font-size:clamp(25px,7vw,36px)}
 .peek .plate{width:min(56vw,32svh);margin:0}
-.list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}.list a{text-decoration:none;display:block}
-.list .ring{display:block;border-radius:50%;padding:5px;transition:transform .35s}.list a:hover .ring{transform:rotate(-4deg)}.list h3{margin-top:10px;text-align:center;font-size:clamp(12px,3.5vw,19px);line-height:1.08}
-@media(min-width:820px){.list{grid-template-columns:repeat(3,190px);gap:56px;justify-content:center}#recipes h2{text-align:center}
+.all{display:flex;justify-content:center;margin-top:34px}#recipes h2{text-align:center}
+@media(min-width:820px){
 .peek .show{grid-template-columns:auto auto;justify-content:center;gap:18px 64px}.peek .show>div:first-child{max-width:420px;align-self:end}.peek .plate{width:min(280px,46svh);grid-column:2;grid-row:1/span 2}.peek .show>div:last-child{grid-column:1}.peek .ask>div:first-child{align-self:center}}
 </style>
 <body><main id="page"></main><div id="peek"></div>
 <script src="/words.js"></script><script src="/recipes.js"></script><script src="/assets/drawings.js"></script><script src="/assets/site.js"></script><script src="/assets/seeds.js"></script><script src="/assets/count.js"></script>
 <script>
 const LIST=RECIPES.filter(r=>!r.hide),NEXT=safe(WORDS.nextTitle);
-const by=f=>f==='kiwi'?null:LIST.findLast(r=>r.fruit===f&&shown(r))||LIST.findLast(r=>r.fruit===f); // the newest recipe with that fruit; the kiwi always asks what to make next
-$('#page').innerHTML=`<section class="hero water"><div class="in bar"><a href="#recipes">Recipes</a><a href="${IG}">Instagram</a></div>
+const by=f=>f==='kiwi'?null:LIST.findLast(r=>r.fruit===f&&!r.book&&shown(r))||LIST.find(r=>r.fruit===f&&r.photo)||LIST.findLast(r=>r.fruit===f); // the newest recipe with that fruit; the kiwi always asks what to make next
+const PICS=LIST.filter(r=>r.photo||!r.chapter); // the home page shows the ones with a photo; the recipe box has every one
+$('#page').innerHTML=`<section class="hero water"><div class="in bar"><a href="/recipes/">Recipes</a><a href="${IG}">Instagram</a></div>
 <div class="mid"><div class="crown">${HC.crown(640,{body:HC.C.coconut}).replace(/<g transform="translate[\s\S]*$/,'</svg>')}${HC.TIPS.map(([x,y,n,r])=>`<button data-f="${n}" style="left:${x/6.4}%;top:${y/5.9}%" aria-label="${by(n)?safe(by(n).name):NEXT}">${HC.icon(n,60).replace('<svg ','<svg ')}</button>`).join('')}</div>
 <div><h1>${tidy(WORDS.headline)}</h1><p>${tidy(WORDS.tap)}</p></div></div></section>
-<section class="sec coconut" id="recipes"><div class="in"><h2>${tidy(WORDS.recipesTitle)}</h2><div class="list">${LIST.map(r=>`<a ${shown(r)?`href="${link(r)}"`:''}><span class="ring ${r.color}">${plate(r)}</span><h3>${safe(r.name)}</h3>${shown(r)?'':'<p class="soon" style="text-align:center">Coming soon</p>'}</a>`).join('')}</div></div></section>
+<section class="sec coconut" id="recipes"><div class="in"><h2>${tidy(WORDS.recipesTitle)}</h2><div class="list">${PICS.map(r=>`<a ${shown(r)?`href="${link(r)}"`:''}><span class="ring ${r.color}">${plate(r)}</span><h3>${safe(r.name)}</h3>${shown(r)?'':'<p class="soon" style="text-align:center">Coming soon</p>'}</a>`).join('')}</div>${LIST.length>PICS.length?`<p class="all"><a class="btn" href="/recipes/">See all ${LIST.length} recipes</a></p>`:''}</div></section>
 ${ask('kiwi')}${queen('dragon')}${foot('blueberry',HC.C.mango)}`;
 $('#peek').innerHTML=HC.TIPS.map(([, ,n])=>{const r=by(n);return `<div class="peek ${r?r.color:'kiwi'}" id="p-${n}" role="dialog" aria-modal="true" aria-label="${r?safe(r.name):NEXT}" inert><div class="in"><div class="bar"><button class="back">Pick another fruit</button></div>${r?`<div class="show"><div><h2 class="${(r.line||r.name).length>45?'long':''}">${pretty(r.line||r.name)}</h2></div>${plate(r)}<div>${shown(r)?`<a class="btn" href="${link(r)}">Get the recipe</a>`:'<p class="soon">Recipe coming soon</p>'}</div></div>`:`<div class="show ask" style="grid-template-columns:1fr"><div><h2>${tidy(WORDS.nextTitle)}</h2>${foods()}</div></div>`}</div></div>`}).join('');
 let from;const shut=()=>{const o=$('.peek.open');if(!o)return;o.classList.remove('open');o.inert=true;$('#page').inert=false;document.body.style.overflow='';from?.focus({preventScroll:true});};

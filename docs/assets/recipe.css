@@ -8,6 +8,7 @@
 .ings input{position:absolute;opacity:0}.ings i{width:30px;height:30px;border-radius:50%;border:2px solid var(--blueberry);display:grid;place-items:center}.ings i svg{width:31px;height:31px;scale:0;transition:scale .3s cubic-bezier(.3,1.7,.5,1)}
 .ings input:checked+i{border-color:transparent}.ings input:checked+i svg{scale:1}.ings input:checked~span{opacity:.55}.ings input:focus-visible+i{outline:3px solid var(--watermelon);outline-offset:3px}
 .steps{list-style:none;padding:0;margin-top:26px;display:grid;gap:18px;max-width:600px}.steps li{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;font-size:16px;font-weight:600}.steps b{font:400 34px/1 Shrikhand}
+.labels{margin-top:26px;font-weight:600;font-size:15px}.shop{margin-top:40px;display:grid;gap:12px;max-width:600px}.shop p{font-weight:600}.shop b{display:block;font-weight:800}
 .watch .in{display:grid;gap:28px}.film{width:190px;aspect-ratio:9/16;margin:0;border-radius:18px;object-fit:cover}.film.blank{display:grid;place-items:center;text-align:center;border-radius:18px;border-width:2px;padding:28px}
 .more .in{display:grid;gap:26px}.more .plate{width:180px}
 .share{margin-top:18px;display:flex;gap:20px;align-items:center;font-weight:700}

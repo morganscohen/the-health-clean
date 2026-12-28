@@ -3,7 +3,7 @@
 const q=new URLSearchParams(location.search);
 if(q.has('me')){const off=localStorage.getItem('hc-me');off?localStorage.removeItem('hc-me'):localStorage.setItem('hc-me','1');alert(off?'Your visits on this device count again.':'Your visits on this device won’t be counted.');history.replaceState(null,'',location.pathname);}
 if(!/(^|\.)thehealthclean\.com$/.test(location.hostname)||localStorage.getItem('hc-me')||navigator.globalPrivacyControl||['1','yes'].includes(navigator.doNotTrack))return;
-const page=/^\/recipes\/([a-z0-9-]+)\//.exec(location.pathname)?.[1]||'home';
+const page=/^\/recipes\/([a-z0-9-]+)\//.exec(location.pathname)?.[1]||(location.pathname.startsWith('/recipes')?'recipes':'home');
 const add=(event,label)=>fetch('https://mosocreativestudio.com/api/health-clean/count',{method:'POST',mode:'no-cors',keepalive:true,credentials:'omit',body:JSON.stringify({event,label})}).catch(()=>{});
 const from=()=>{const f=q.get('from');if(f==='bio')return 'instagram-bio';if(['instagram','facebook','tiktok','pinterest','youtube','threads'].includes(f))return f;
  let h='';try{h=new URL(document.referrer).hostname.toLowerCase();}catch{}
