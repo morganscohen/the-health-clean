@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>All the recipes, The Health Clean</title>
 <meta name="description" content="Every recipe in Morgan’s recipe box, from breakfast to ice cream."><link rel="canonical" href="https://thehealthclean.com/recipes/"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/png" sizes="512x512" href="/assets/share/crown-icon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:url" content="https://thehealthclean.com/recipes/"><meta property="og:title" content="All the recipes"><meta property="og:description" content="Every recipe in Morgan’s recipe box, from breakfast to ice cream."><meta property="og:image" content="https://thehealthclean.com/assets/share/home.jpg"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/brand.css"><link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/brand.css?v=ce89313a"><link rel="stylesheet" href="/assets/site.css?v=0d5dfdee">
 <style>
 .top{padding-bottom:44px}.top .mid{display:grid;justify-items:center;gap:20px;text-align:center;padding-top:14px}
 .find{width:min(100%,420px);height:50px;border:0;border-radius:99px;padding:0 24px;font:600 17px Figtree,sans-serif;color:var(--blueberry);background:var(--coconut);-webkit-appearance:none;appearance:none}.find::placeholder{color:var(--blueberry);opacity:.72}.find:focus-visible{outline:3px solid var(--mango);outline-offset:3px;border-radius:99px}
@@ -15,7 +15,7 @@
 @media(min-width:960px){.rows{grid-template-columns:repeat(3,1fr)}}
 </style>
 <body><main id="page"></main>
-<script src="/words.js"></script><script src="/recipes.js"></script><script src="/assets/drawings.js"></script><script src="/assets/site.js"></script><script src="/assets/count.js"></script>
+<script src="/words.js?v=5d190089"></script><script src="/recipes.js?v=9a463ddd"></script><script src="/assets/drawings.js?v=caa5b317"></script><script src="/assets/site.js?v=ed8b7efc"></script><script src="/assets/count.js?v=59fee33a"></script>
 <script>
 const LIST=RECIPES.filter(r=>!r.hide),SHORT={breakfast:'Breakfast',sandwiches:'Lunch',mains:'Dinner',vegetables:'Veggies',baking:'Baking',cookies:'Cookies',chocolate:'Chocolate',frozen:'Ice cream'};
 const row=r=>`<li><a href="${link(r)}">${r.photo?`<img src="/assets/photos/${r.photo}.webp" alt="" loading="lazy" style="object-position:${r.spot||'50% 50%'}">`:`<i>${HC.icon(r.icon||r.fruit,60)}</i>`}<span>${tidy(r.name)}${r.ready?'':'<br><small>Coming soon</small>'}</span></a></li>`;

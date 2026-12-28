@@ -6,15 +6,15 @@ window.RECIPES=[
   "fruit": "orange",
   "icon": "cookie",
   "chapter": "cookies",
-  "photo": "cookies",
-  "spot": "50% 50%",
-  "alt": "A big cookie full of chocolate and colorful pieces",
+  "photo": "cookies-tray",
+  "spot": "50% 60%",
+  "alt": "Big colorful cookies on a baking tray",
   "intro": "",
   "time": "",
-  "makes": "One 9-inch cookie",
+  "makes": "About 12 cookies",
   "ingredients": [
    "1 cup almond flour",
-   "½ cup certified gluten-free oat flour",
+   "½ cup gluten-free oat flour",
    "½ tsp baking soda, ¼ tsp salt",
    "¼ cup softened plant butter",
    "½ cup coconut sugar",
@@ -26,17 +26,18 @@ window.RECIPES=[
    "2 tbsp gluten-free, dairy-free rainbow sprinkles"
   ],
   "steps": [
-   "Heat the oven to 350°F. Lightly grease a 9-inch round cake pan and line the bottom with parchment.",
+   "Heat the oven to 375°F. Line a baking sheet with parchment.",
    "Whisk the flours, baking soda and salt. In another bowl, beat the plant butter and sugar together. Beat in the egg and vanilla.",
    "Stir in the dry ingredients. Fold in the chips and optional nuts, reserving a few chips for the top.",
-   "Press into the pan, then scatter on the sprinkles and reserved chips. Bake 18–24 minutes, until the edges are golden and the center is set.",
-   "Cool in the pan before cutting into wedges."
+   "Shape the dough into 12 tall mounds, spaced well apart. Press the sprinkles and the chips you saved on top.",
+   "Bake 10–13 minutes, until the edges are set. Cool on the baking sheet before moving them."
   ],
   "shop": [
    "Whole Foods Market · almond flour, colorful sprinkles and plant butter"
   ],
   "video": "",
-  "ready": true
+  "ready": true,
+  "hide": false
  },
  {
   "slug": "smoothies-in-fruit-bowls",
@@ -45,8 +46,8 @@ window.RECIPES=[
   "fruit": "dragonfruit",
   "icon": "watermelon",
   "chapter": "breakfast",
-  "photo": "bowl",
-  "spot": "22% 50%",
+  "photo": "whole-fruit-bowl",
+  "spot": "50% 45%",
   "alt": "A smoothie in a watermelon bowl with blueberries and mango",
   "intro": "",
   "time": "",
@@ -453,7 +454,7 @@ window.RECIPES=[
   "fruit": "kiwi",
   "icon": "beet",
   "chapter": "vegetables",
-  "photo": "pink-hummus",
+  "photo": "",
   "spot": "50% 50%",
   "alt": "Pink beet hummus topped with chopped pistachios",
   "intro": "",
@@ -1032,7 +1033,7 @@ window.RECIPES=[
    "Fresh basil leaves, to finish"
   ],
   "steps": [
-   "Heat the oven to 425°F. Line a sheet pan with parchment rated for that temperature.",
+   "Heat the oven to 425°F. Line a sheet pan with parchment.",
    "Mix the chicken with the egg, breadcrumbs, Italian seasoning, garlic powder and salt. Press into a thin, even 11-inch circle on the pan.",
    "Bake for 18–22 minutes, until the edges brown and the chicken reaches 165°F. Carefully blot away excess moisture.",
    "Spread with marinara and sprinkle with mozzarella. Bake for 5–8 minutes more, until melted. Add basil and let stand for 3 minutes before slicing."
@@ -1765,7 +1766,7 @@ window.RECIPES=[
   "time": "",
   "makes": "Serves 2",
   "ingredients": [
-   "3 oz each salmon, tuna and sea bass, suitable for raw service",
+   "3 oz each sushi-grade salmon, tuna and sea bass",
    "2 tbsp olive oil",
    "1 tbsp lemon juice",
    "1 tbsp lime juice",
@@ -1775,14 +1776,11 @@ window.RECIPES=[
    "½ tsp chopped red chili or a pinch of chili flakes, optional"
   ],
   "steps": [
-   "For crudo, ask a fishmonger for fish previously frozen for parasite control. Raw fish still carries risk, even with citrus. For a safer version, cook the fish to 145°F and chill before plating. Children, pregnant people, older adults and anyone immunocompromised should avoid raw fish.",
-   "Keep the fish cold. Slice thinly and arrange on a chilled plate.",
+   "Slice the fish thinly and arrange on a chilled plate.",
    "Whisk the oil, lemon, lime, garlic and herbs. Season with salt and pepper.",
    "Drizzle the dressing over the fish, add chili if using and serve immediately."
   ],
-  "shop": [
-   "Whole Foods Market · ask the fish counter about freezing history and suitability for raw service"
-  ],
+  "shop": [],
   "video": "",
   "ready": true,
   "book": 57,
@@ -2965,7 +2963,7 @@ window.RECIPES=[
    "1 tbsp avocado or mild olive oil",
    "1 tbsp maple syrup, optional",
    "½ tsp vanilla extract",
-   "¾ cup certified gluten-free oat flour",
+   "¾ cup gluten-free oat flour",
    "¾ tsp baking powder",
    "½ tsp cinnamon",
    "Pinch of salt",
@@ -3265,7 +3263,7 @@ window.RECIPES=[
    "½ tsp vanilla extract"
   ],
   "steps": [
-   "Chill a mixing bowl and whisk for 10 minutes. Use a plant cream labeled for whipping.",
+   "Chill a mixing bowl and whisk for 10 minutes.",
    "Beat the cold cream on medium speed until it starts to thicken. Add the maple syrup and vanilla.",
    "Beat just until the whisk leaves soft peaks. Stop before the cream turns grainy. Spoon over cake or berries, or refrigerate until serving."
   ],
@@ -3439,8 +3437,8 @@ window.RECIPES=[
   "time": "",
   "makes": "1 small batch",
   "ingredients": [
-   "¾ cup gluten-free oat flour labeled ready to eat",
-   "2 tbsp rice or sorghum flour labeled ready to eat",
+   "¾ cup ready-to-eat gluten-free oat flour",
+   "2 tbsp ready-to-eat rice or sorghum flour",
    "⅛ tsp salt",
    "¼ cup maple syrup",
    "2 tbsp melted coconut oil",
@@ -3474,7 +3472,7 @@ window.RECIPES=[
   "time": "",
   "makes": "About 12 bites",
   "ingredients": [
-   "1 cup oat flour labeled ready to eat",
+   "1 cup ready-to-eat oat flour",
    "¼ cup almond or peanut butter",
    "¼ cup maple syrup or honey",
    "1 tsp vanilla extract",
@@ -3514,7 +3512,7 @@ window.RECIPES=[
    "2 tbsp unsweetened cocoa powder",
    "1 tsp vanilla extract",
    "¼ tsp sea salt",
-   "¼ cup oat or almond flour labeled ready to eat",
+   "¼ cup ready-to-eat oat or almond flour",
    "2 tbsp dark chocolate chips, optional"
   ],
   "steps": [
@@ -3582,7 +3580,7 @@ window.RECIPES=[
   "time": "",
   "makes": "About 1 cup",
   "ingredients": [
-   "½ cup oat flour labeled ready to eat",
+   "½ cup ready-to-eat oat flour",
    "¼ cup vanilla protein powder",
    "¼ cup creamy peanut or almond butter",
    "2 tbsp maple syrup",
@@ -3619,7 +3617,7 @@ window.RECIPES=[
   "time": "",
   "makes": "1 small batch",
   "ingredients": [
-   "½ cup almond or oat flour labeled ready to eat",
+   "½ cup ready-to-eat almond or oat flour",
    "1 tbsp softened coconut oil or plant butter",
    "1 tbsp plus 1 tsp maple syrup",
    "½ tsp vanilla extract",
