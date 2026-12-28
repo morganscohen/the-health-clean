@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Health Clean</title>
 <meta name="description" content="Gluten and dairy-free recipes full of color, from Morgan, the Queen of Clean."><link rel="canonical" href="https://thehealthclean.com/"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" type="image/png" sizes="512x512" href="/assets/share/crown-icon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:url" content="https://thehealthclean.com/"><meta property="og:title" content="The Health Clean"><meta property="og:description" content="Good food deserves a crown."><meta property="og:image" content="https://thehealthclean.com/assets/share/home.jpg"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/assets/brand.css?v=ce89313a"><link rel="stylesheet" href="/assets/site.css?v=0d5dfdee">
+<link rel="stylesheet" href="/assets/brand.css?v=ce89313a"><link rel="stylesheet" href="/assets/site.css?v=523ed6bb">
 <style>
 .hero{min-height:min(88svh,640px);display:flex;flex-direction:column;overflow:hidden}
 .mid{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,3.4svh,30px);padding:6px 24px 40px;text-align:center}
@@ -18,12 +18,11 @@
 .peek .show{flex:1;display:grid;align-content:center;gap:26px}.peek h2{font-size:clamp(28px,8vw,40px)}.peek h2.long{font-size:clamp(25px,7vw,36px)}
 .peek .plate{width:min(56vw,32svh);margin:0}
 .all{display:flex;justify-content:center;margin-top:34px}#recipes h2{text-align:center}
-@media(min-width:560px){#recipes .list{max-width:660px;margin-inline:auto}#recipes .list a{width:min(180px,(100% - 80px)/3)}} /* two rows of three */
 @media(min-width:820px){
-.peek .show{grid-template-columns:auto auto;justify-content:center;gap:18px 64px}.peek .show>div:first-child{max-width:420px;align-self:end}.peek .plate{width:min(280px,46svh);grid-column:2;grid-row:1/span 2}.peek .show>div:last-child{grid-column:1}.peek .ask>div:first-child{align-self:center}}
+.peek .show{grid-template-columns:auto auto;justify-content:center;gap:18px 64px}.peek .show>div:first-child{max-width:540px;align-self:end}.peek .plate{width:min(280px,46svh);grid-column:2;grid-row:1/span 2}.peek .show>div:last-child{grid-column:1}.peek .ask>div:first-child{align-self:center}}
 </style>
 <body><main id="page"></main><div id="peek"></div>
-<script src="/words.js?v=5d190089"></script><script src="/recipes.js?v=9a463ddd"></script><script src="/assets/drawings.js?v=caa5b317"></script><script src="/assets/site.js?v=ed8b7efc"></script><script src="/assets/seeds.js?v=f221a1f2"></script><script src="/assets/count.js?v=59fee33a"></script>
+<script src="/words.js?v=5d190089"></script><script src="/recipes.js?v=f5f38ccd"></script><script src="/assets/drawings.js?v=caa5b317"></script><script src="/assets/demos.js?v=cfc825a5"></script><script src="/assets/demo-kit.js?v=9d9b3033"></script><script src="/assets/demo-recipes.js?v=8250ac4d"></script><script src="/assets/site.js?v=962df346"></script><script src="/assets/seeds.js?v=f221a1f2"></script><script src="/assets/count.js?v=59fee33a"></script>
 <script>
 const LIST=RECIPES.filter(r=>!r.hide),NEXT=safe(WORDS.nextTitle);
 const by=f=>f==='kiwi'?null:LIST.findLast(r=>r.fruit===f&&!r.book&&shown(r))||LIST.find(r=>r.fruit===f&&r.photo)||LIST.findLast(r=>r.fruit===f); // the newest recipe with that fruit; the kiwi always asks what to make next
@@ -31,9 +30,9 @@ const PICS=LIST.filter(r=>r.photo&&r.ready).slice(0,6),DONE=LIST.filter(r=>r.rea
 $('#page').innerHTML=`<section class="hero water"><div class="in bar"><a href="/recipes/">Recipes</a><a href="${IG}">Instagram</a></div>
 <div class="mid"><div class="crown">${HC.crown(640,{body:HC.C.coconut}).replace(/<g transform="translate[\s\S]*$/,'</svg>')}${HC.TIPS.map(([x,y,n,r])=>`<button data-f="${n}" style="left:${x/6.4}%;top:${y/5.9}%" aria-label="${by(n)?safe(by(n).name):NEXT}">${HC.icon(n,60).replace('<svg ','<svg ')}</button>`).join('')}</div>
 <div><h1>${tidy(WORDS.headline)}</h1><p>${tidy(WORDS.tap)}</p></div></div></section>
-<section class="sec coconut" id="recipes"><div class="in"><h2>${tidy(WORDS.recipesTitle)}</h2><div class="list">${PICS.map(r=>`<a ${shown(r)?`href="${link(r)}"`:''}><span class="ring ${r.color}">${plate(r)}</span><h3>${safe(r.name)}</h3>${shown(r)?'':'<p class="soon" style="text-align:center">Coming soon</p>'}</a>`).join('')}</div>${DONE>PICS.length?`<p class="all"><a class="btn" href="/recipes/">See all ${DONE} recipes</a></p>`:''}</div></section>
+<section class="sec coconut" id="recipes"><div class="in"><h2>${tidy(WORDS.recipesTitle)}</h2>${wall(PICS,'coconut','own')}${DONE>PICS.length?`<p class="all"><a class="btn" href="/recipes/">See all ${DONE} recipes</a></p>`:''}</div></section>
 ${ask('kiwi')}${queen('dragon')}${foot('blueberry',HC.C.mango)}`;
-$('#peek').innerHTML=HC.TIPS.map(([, ,n])=>{const r=by(n);return `<div class="peek ${r?r.color:'kiwi'}" id="p-${n}" role="dialog" aria-modal="true" aria-label="${r?safe(r.name):NEXT}" inert><div class="in"><div class="bar"><button class="back">Pick another fruit</button></div>${r?`<div class="show"><div><h2 class="${(r.line||r.name).length>45?'long':''}">${pretty(r.line||r.name)}</h2></div>${plate(r)}<div>${shown(r)?`<a class="btn" href="${link(r)}">Get the recipe</a>`:'<p class="soon">Recipe coming soon</p>'}</div></div>`:`<div class="show ask" style="grid-template-columns:1fr"><div><h2>${tidy(WORDS.nextTitle)}</h2>${foods()}</div></div>`}</div></div>`}).join('');
+$('#peek').innerHTML=HC.TIPS.map(([, ,n])=>{const r=by(n);return `<div class="peek ${r?r.color:'kiwi'}" id="p-${n}" role="dialog" aria-modal="true" aria-label="${r?safe(r.name):NEXT}" inert><div class="in"><div class="bar"><button class="back">Pick another fruit</button></div>${r?`<div class="show"><div><h2 class="${(r.line||r.name).length>45?'long':''}">${pretty(r.line||r.name)}</h2></div>${round(r)}<div>${shown(r)?`<a class="btn" href="${link(r)}">Get the recipe</a>`:'<p class="soon">Recipe coming soon</p>'}</div></div>`:`<div class="show ask" style="grid-template-columns:1fr"><div><h2>${tidy(WORDS.nextTitle)}</h2>${foods()}</div></div>`}</div></div>`}).join('');
 let from;const shut=()=>{const o=$('.peek.open');if(!o)return;o.classList.remove('open');o.inert=true;$('#page').inert=false;document.body.style.overflow='';from?.focus({preventScroll:true});};
 $$('.crown button').forEach(b=>b.onclick=()=>{const q=b.getBoundingClientRect(),p=$('#p-'+b.dataset.f);p.style.setProperty('--x',q.x+q.width/2+'px');p.style.setProperty('--y',q.y+q.height/2+'px');p.offsetWidth;from=b;p.inert=false;p.classList.add('open');$('#page').inert=true;document.body.style.overflow='hidden';$('.back',p).focus({preventScroll:true});});
 $$('.back').forEach(b=>b.onclick=shut);addEventListener('keydown',e=>e.key==='Escape'&&shut());

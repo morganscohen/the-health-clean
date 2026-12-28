@@ -8,7 +8,7 @@ const blank=(t,c='')=>`<span class="blank ${c}">${t}</span>`;
 let last=R.color;const used=n=>last=[...n].find(c=>c!==last); // two of the same color never touch
 const fr=['blueberry','orange','kiwi','dragonfruit','watermelon','tomato'];
 const share=`<div class="share"><a class="btn" href="#recipe">Jump to the recipe</a><button id="share"><u>Send to a friend</u></button></div>`;
-const head=`<section class="rhero ${R.color}"><div class="in bar">${logo({blueberry:HC.C.mango,dragon:HC.C.mango}[R.color]||HC.C.coconut)}<nav><a href="/recipes/">All recipes</a></nav></div><div class="in show"><h1>${safe(R.name)}</h1>${R.line?`<p class="line">${pretty(R.line)}</p>`:''}${plate(R)}`;
+const head=`<section class="rhero ${R.color}"><div class="in bar">${logo({blueberry:HC.C.mango,dragon:HC.C.mango}[R.color]||HC.C.coconut)}<nav><a href="/recipes/">All recipes</a></nav></div><div class="in show"><h1>${safe(R.name)}</h1>${R.line?`<p class="line">${pretty(R.line)}</p>`:''}${demo(R)?HC.demo.box(R.slug,'hero').replace('scene','scene plate'):plate(R)}`;
 let page='';
 if(!shown(R))page=head+`<p class="soon">Recipe coming soon.</p><p><a class="btn" href="${IG}">Follow along on Instagram</a></p></div></section>`;
 else{
@@ -18,11 +18,12 @@ else{
  const intro=R.intro?`<p>${safe(R.intro).replace(/\n/g,'<br>')}</p>`:LOCALB?blank('A sentence or two from Morgan: why you love it'):'';
  page=head+(facts?`<div class="facts">${facts}</div>`:'')+share+`</div></section>
 <section class="sec ${used(['coconut'])}" id="recipe"><div class="in">${intro?`<div class="intro">${intro}</div>`:''}<h2>What’s in it</h2><ul class="ings">${list.map((t,i)=>`<li><label><input type="checkbox"><i>${HC.icon(fr[i%fr.length],42)}</i><span>${t}</span></label></li>`).join('')}</ul></div></section>
-<section class="sec ${used(R.color==='kiwi'||R.color==='blueberry'?['mango']:['kiwi'])}"><div class="in"><h2>How to make it</h2><ol class="steps">${steps.map((t,i)=>`<li><b>${i+1}</b><span>${t}</span></li>`).join('')}</ol></div></section>`;
+<section class="sec ${used(R.color==='kiwi'||R.color==='blueberry'?['mango']:['kiwi'])}"><div class="in"><h2>How to make it</h2><ol class="steps${demo(R)?' shown':''}">${steps.map((t,i)=>`<li>${demo(R)&&i<HC.demo.steps(R.slug)?HC.demo.box(R.slug,i):''}<b>${i+1}</b><span>${t}</span></li>`).join('')}</ol></div></section>`;
  if(R.video||LOCALB)page+=`<section class="sec watch ${used(R.color==='blueberry'?['water']:next?.color==='blueberry'?['mango','water']:['blueberry'])}"><div class="in"><h2>Watch me make it</h2>${R.video?`<video class="film" src="/assets/videos/${R.video}#t=0.1" controls playsinline preload="metadata"></video>`:blank('Your video goes here','film')}</div></section>`;
 }
-if(next){const c=used([next.color,'kiwi','mango']);page+=`<section class="sec more ${c}"><div class="in"><div><h2>Make this next</h2><p style="font-weight:600;margin:6px 0 14px">${safe(next.name)}</p><a class="btn" href="${link(next)}">Get the recipe</a></div>${plate(next)}</div></section>`;}
+if(next){const c=used([next.color,'kiwi','mango']);page+=`<section class="sec more ${c}"><div class="in"><div><h2>Make this next</h2><p style="font-weight:600;margin:6px 0 14px">${safe(next.name)}</p><a class="btn" href="${link(next)}">Get the recipe</a></div>${round(next)}</div></section>`;}
 const f=used(['mango','coconut']);
 document.body.insertAdjacentHTML('afterbegin',`<main>${page}</main>${foot(f,f==='mango'?HC.C.coconut:HC.C.water)}`);
+if(demo(R))HC.demo.play();
 const sh=$('#share');if(sh)sh.onclick=async()=>{const url=location.origin+location.pathname;try{if(navigator.share)await navigator.share({title:R.name,url});else{await navigator.clipboard.writeText(url);sh.textContent='Link copied';}}catch{}};
 })();

@@ -32,9 +32,6 @@ window.RECIPES=[
    "Shape the dough into 12 tall mounds, spaced well apart. Press the sprinkles and the chips you saved on top.",
    "Bake 10–13 minutes, until the edges are set. Cool on the baking sheet before moving them."
   ],
-  "shop": [
-   "Whole Foods Market · almond flour, colorful sprinkles and plant butter"
-  ],
   "video": "",
   "ready": true,
   "hide": false
@@ -65,9 +62,6 @@ window.RECIPES=[
    "Blend the measured watermelon first to release the juice. Add the frozen banana and berries and blend until thick, stopping to scrape the sides.",
    "Divide the smoothie between the melon halves. Top with blueberries, mango and granola and serve right away."
   ],
-  "shop": [
-   "Trader Joe’s · mini watermelon, frozen fruit and granola"
-  ],
   "video": "smoothies-in-fruit-bowls.mp4",
   "ready": true
  },
@@ -95,10 +89,6 @@ window.RECIPES=[
    "Stir the yogurt, maple syrup, protein powder and peanut butter until smooth.",
    "Spoon into a round silicone mold or lined mini muffin pan. Freeze until firm, about 1–2 hours.",
    "Lift out one bite at a time and coat in melted chocolate. Return to the freezer to set."
-  ],
-  "shop": [
-   "Whole Foods Market · coconut yogurt, maple syrup and peanut butter",
-   "Hu Kitchen · chocolate for coating"
   ],
   "video": "",
   "ready": true
@@ -128,9 +118,6 @@ window.RECIPES=[
    "Whisk the tahini, melted coconut oil, maple syrup, vanilla and salt until smooth. For chocolate fudge, whisk in the cocoa.",
    "Pour into a small parchment-lined container. Freeze for 1–2 hours until solid.",
    "Lift out with the paper and cut into squares. Store in the refrigerator or freezer."
-  ],
-  "shop": [
-   "MOM’s Organic Market · tahini, maple syrup and coconut oil"
   ],
   "video": "",
   "ready": true,
@@ -163,9 +150,6 @@ window.RECIPES=[
    "Wash and dry the vegetables. Seed and slice the peppers, cut the carrots and cucumber into sticks and halve the radishes.",
    "Trim the snap peas. Spoon the hummus into a shallow bowl and place on a board.",
    "Fan the vegetables around the bowl in groups by color. Fill any gaps with cherry tomatoes. Serve chilled."
-  ],
-  "shop": [
-   "Trader Joe’s · fresh vegetables and hummus ingredients"
   ],
   "video": "",
   "ready": true,
@@ -201,7 +185,6 @@ window.RECIPES=[
    "For the glaze, beat the oat whipping cream, vanilla bean paste and maple sugar with a hand mixer until you have a smooth glaze.",
    "Dip the donuts in the glaze."
   ],
-  "shop": [],
   "video": "",
   "ready": true,
   "book": 95,
@@ -232,9 +215,6 @@ window.RECIPES=[
    "Halve the potatoes lengthwise. Scoop out enough flesh to hold an egg in each half. Brush with oil, season and bake cut side up for 10–15 minutes.",
    "Meanwhile, cook the bacon in a skillet until crisp. Drain and crumble.",
    "Lower the oven to 375°F. Crack an egg into each potato half and scatter the bacon on top. Begin checking at 12–15 minutes and bake until the eggs are set and reach 160°F."
-  ],
-  "shop": [
-   "Giant Food · baking potatoes, eggs and bacon"
   ],
   "video": "potato-boats.mp4",
   "ready": true,
@@ -269,9 +249,6 @@ window.RECIPES=[
    "Bake 18–22 minutes until the edges are golden. Let the shells cool completely before gently lifting them from the pan.",
    "Just before serving, spoon 2 tbsp yogurt into each cup and top with berries."
   ],
-  "shop": [
-   "Whole Foods Market · rolled oats, coconut yogurt and bananas"
-  ],
   "video": "",
   "ready": true,
   "book": 22
@@ -303,9 +280,6 @@ window.RECIPES=[
    "Brush the zucchini with oil and sear in a skillet over medium-high heat for 1–2 minutes per side. Transfer to a clean plate.",
    "Cook the patties in the skillet for about 3 minutes per side, until the centers reach 160°F.",
    "Spread mustard on 8 zucchini rounds. Top each with a burger, a tomato slice and another zucchini round."
-  ],
-  "shop": [
-   "Trader Joe’s · ground beef, zucchini and mustard"
   ],
   "video": "",
   "ready": true,
@@ -340,10 +314,6 @@ window.RECIPES=[
    "Press firmly into a parchment-lined 8-inch square pan. Chill or freeze for 1–2 hours, then cut into bars.",
    "Microwave the chocolate with optional oil in 20-second intervals, stirring between each. Dip or drizzle the cold bars and refrigerate until set."
   ],
-  "shop": [
-   "MOM’s Organic Market · oats, seeds and nut butter",
-   "Enjoy Life · chocolate chips"
-  ],
   "video": "",
   "ready": true,
   "book": 126
@@ -369,9 +339,6 @@ window.RECIPES=[
    "Set a silicone mini muffin mold on a flat tray. Spoon 1 tbsp yogurt into each of 12 wells.",
    "Sprinkle the cereal over the yogurt. Press just enough to anchor the cereal, keeping the two layers distinct.",
    "Freeze for 1–2 hours, until firm enough to pop out. Let the bites soften a few minutes before eating."
-  ],
-  "shop": [
-   "Whole Foods Market · thick coconut yogurt and crunchy cereal"
   ],
   "video": "",
   "ready": true,
@@ -406,9 +373,6 @@ window.RECIPES=[
    "Churn for 20–30 minutes. Add cake and chocolate in the last 5 minutes, or fold them in by hand.",
    "Layer in a freezer container and swirl in the jam. Freeze 2–4 hours. Soften for 10–15 minutes before scooping if needed."
   ],
-  "shop": [
-   "Whole Foods Market · coconut milk, oat milk, dairy-free cake and chocolate"
-  ],
   "video": "",
   "ready": true,
   "book": 152
@@ -438,10 +402,6 @@ window.RECIPES=[
    "Heat the oven according to the crust package, usually around 425°F. Whisk the maple sugar into the BBQ sauce until dissolved.",
    "Toss the chicken with 2 tbsp of the sauce. Spread the rest over the crust. Scatter on the cheese, chicken and onion.",
    "Bake according to the crust directions, checking after 10 minutes, until the edges are crisp, the cheese melts and the chicken reaches 165°F. Let stand 2 minutes before slicing."
-  ],
-  "shop": [
-   "Oggi Foods · gluten-free crust",
-   "Whole Foods Market · chicken, maple sugar and dairy-free cheese"
   ],
   "video": "",
   "ready": true,
@@ -475,9 +435,6 @@ window.RECIPES=[
    "Blend for 2–3 minutes, scraping down the bowl. For a thicker dip, blend in the reserved chickpeas. If too stiff, add water 1 tsp at a time.",
    "Chill for at least 30 minutes to firm up. Garnish with any remaining chickpeas."
   ],
-  "shop": [
-   "Trader Joe’s · cooked beets, chickpeas, tahini and lemon"
-  ],
   "video": "",
   "ready": true,
   "book": 76
@@ -508,9 +465,6 @@ window.RECIPES=[
    "Halve the pickles lengthwise. Scoop out some of the soft centers with a teaspoon and pat the halves dry.",
    "Flake the tuna into a bowl. Mix with the mayonnaise, celery, mustard, lemon juice and pepper.",
    "Mound the salad on four pickle halves and close each sandwich with a matching half."
-  ],
-  "shop": [
-   "Giant Food · whole dill pickles, canned tuna and celery"
   ],
   "video": "",
   "ready": true,
@@ -544,10 +498,6 @@ window.RECIPES=[
    "Whisk the eggs until foamy. Beat in the seasonings, oat flour and optional baking powder.",
    "Fold in the vegetables. Pour into the dish and bake for 25–30 minutes, until puffed and set at 160°F in the center."
   ],
-  "shop": [
-   "Trader Joe’s · zucchini, cherry tomatoes and eggs",
-   "Bob’s Red Mill · oat flour"
-  ],
   "video": "",
   "ready": true,
   "book": 7
@@ -579,9 +529,6 @@ window.RECIPES=[
    "Heat the oven to 350°F. Lightly oil a 16 oz ovenproof dish.",
    "Whisk the egg, nut milk and vanilla. Stir in the oats, protein powder, baking powder and cinnamon. Pour into the dish.",
    "Bake for 22–28 minutes, until the middle is set and reaches 160°F. Let cool for 5 minutes before eating."
-  ],
-  "shop": [
-   "MOM’s Organic Market · rolled oats, nut milk and cinnamon"
   ],
   "video": "",
   "ready": true,
@@ -615,9 +562,6 @@ window.RECIPES=[
    "Divide the filling among the wells. Whisk the eggs, salt and pepper and pour over the filling.",
    "Bake for 15–20 minutes, until the centers are set at 160°F. Rest 5 minutes before removing."
   ],
-  "shop": [
-   "Trader Joe’s · ground chicken and fresh produce"
-  ],
   "video": "",
   "ready": true,
   "book": 10
@@ -648,9 +592,6 @@ window.RECIPES=[
    "Peel the sweet potato and cut into 1-inch cubes. Cover with water and simmer 12–15 minutes, until fork-tender. Drain and mash with half the oil and half the salt.",
    "Heat the remaining oil in a skillet over medium heat. Add the chicken, garlic powder, remaining salt and pepper. Cook, breaking up the meat, for 6–8 minutes or until it reaches 165°F.",
    "Divide the mash between two bowls. Spoon the chicken on top and finish with sliced avocado."
-  ],
-  "shop": [
-   "Trader Joe’s · ground chicken and fresh produce"
   ],
   "video": "",
   "ready": true,
@@ -685,10 +626,6 @@ window.RECIPES=[
    "Stir the two mixtures together. Add the milk or water if the batter is too thick to spoon.",
    "Lightly oil a nonstick skillet over medium heat. Divide the batter into 3–4 small pancakes. Cook 2–3 minutes, until bubbles form, then flip and cook 1–2 minutes more, until golden and set in the middle."
   ],
-  "shop": [
-   "Bob’s Red Mill · oat flour",
-   "Whole Foods Market · bananas, eggs and baking staples"
-  ],
   "video": "",
   "ready": true,
   "book": 13
@@ -720,9 +657,6 @@ window.RECIPES=[
    "Stir in the protein powder, hemp, flax, chia and cinnamon. Loosen with a splash of water if the oats are too stiff.",
    "Let the oatmeal stand a few minutes to thicken. Finish with berries or almond butter if you like."
   ],
-  "shop": [
-   "MOM’s Organic Market · rolled oats, hemp, flax and chia"
-  ],
   "video": "",
   "ready": true,
   "book": 14
@@ -752,9 +686,6 @@ window.RECIPES=[
    "Grate the zucchini and squeeze it dry in a clean towel.",
    "Gently mix the zucchini, chicken, egg, salt and pepper. Season with garlic or onion powder if using. Shape into small, flat patties.",
    "Heat a thin layer of olive oil in a skillet over medium heat. Cook the patties for about 3–4 minutes per side, until their centers reach 165°F."
-  ],
-  "shop": [
-   "Trader Joe’s · ground chicken and fresh produce"
   ],
   "video": "",
   "ready": true,
@@ -793,10 +724,6 @@ window.RECIPES=[
    "Stir in the flour, protein powder, baking powder, cinnamon and salt. Add just enough non-dairy milk to make a thick but pourable batter.",
    "Pour into the dish and bake 20–25 minutes, until set at 160°F in the middle. Cool for 5 minutes."
   ],
-  "shop": [
-   "Bob’s Red Mill · oat flour",
-   "Whole Foods Market · bananas, eggs and baking staples"
-  ],
   "video": "",
   "ready": true,
   "book": 17,
@@ -826,9 +753,6 @@ window.RECIPES=[
   "steps": [
    "Blend the almond milk, coconut water, protein powder, strawberries and mango until smooth.",
    "Pour into a bowl and scatter the granola and mixed berry cereal over the top just before eating."
-  ],
-  "shop": [
-   "Whole Foods Market · fruit, granola, cereal and almond milk"
   ],
   "video": "",
   "ready": true,
@@ -862,9 +786,6 @@ window.RECIPES=[
    "Refrigerate until the chia has swollen and the pudding holds its shape on a spoon.",
    "Mix in the protein and wheatgrass powders, blueberries and açaí. Add a little more water to loosen as needed. Finish with cacao nibs, cinnamon, almond butter and coconut yogurt."
   ],
-  "shop": [
-   "MOM’s Organic Market · berries, chia seeds, almond butter and cacao nibs"
-  ],
   "video": "",
   "ready": true,
   "book": 21,
@@ -897,9 +818,6 @@ window.RECIPES=[
    "Add the nut butter, ¼ cup liquid and any optional extras. Start on low and increase the speed, using the tamper or stopping to scrape the sides.",
    "Add more liquid only 1–2 tbsp at a time if the blades stall. Scoop into bowls when the mixture is as thick as soft serve."
   ],
-  "shop": [
-   "Whole Foods Market · frozen açaí purée, berries and nut butter"
-  ],
   "video": "",
   "ready": true,
   "book": 23
@@ -930,9 +848,6 @@ window.RECIPES=[
    "Blend the cashew milk, date paste, cacao nibs, maca, lucuma and cinnamon until the nibs are finely ground.",
    "Add the banana and blend for 30–45 seconds, until creamy. Serve cold."
   ],
-  "shop": [
-   "MOM’s Organic Market · cashew milk, dates and cacao nibs"
-  ],
   "video": "",
   "ready": true,
   "book": 24
@@ -962,9 +877,6 @@ window.RECIPES=[
    "Heat the oven to 400°F. Line a sheet pan with parchment and slice the eggplant into ½-inch rounds.",
    "Brush the rounds with olive oil and season both sides with salt, pepper, garlic powder and Italian seasoning. Arrange in a single layer and roast 15 minutes, flipping halfway.",
    "Spread the marinara over the rounds. Add the vegan mozzarella and pepperoni, then bake another 5–7 minutes, until the cheese melts."
-  ],
-  "shop": [
-   "Whole Foods Market · eggplant, plant-based cheese and vegan pepperoni"
   ],
   "video": "",
   "ready": true,
@@ -1001,9 +913,6 @@ window.RECIPES=[
    "Fill one pepper half with the mixed greens, tomato, avocado, chicken, turkey and prosciutto.",
    "Spoon on the iceberg slaw, drizzle with chili oil and cap with the other pepper half."
   ],
-  "shop": [
-   "Giant Food · sliced deli meats, peppers and pepperoncini"
-  ],
   "video": "",
   "ready": true,
   "book": 31
@@ -1037,9 +946,6 @@ window.RECIPES=[
    "Mix the chicken with the egg, breadcrumbs, Italian seasoning, garlic powder and salt. Press into a thin, even 11-inch circle on the pan.",
    "Bake for 18–22 minutes, until the edges brown and the chicken reaches 165°F. Carefully blot away excess moisture.",
    "Spread with marinara and sprinkle with mozzarella. Bake for 5–8 minutes more, until melted. Add basil and let stand for 3 minutes before slicing."
-  ],
-  "shop": [
-   "Whole Foods Market · ground chicken, gluten-free crumbs and marinara"
   ],
   "video": "",
   "ready": true,
@@ -1076,10 +982,6 @@ window.RECIPES=[
    "Mist with avocado oil. Air-fry in a single layer at 375°F for 8–10 minutes, flipping halfway, until crisp and golden.",
    "Stir the coconut aminos, sriracha and chili oil together. Mix in tahini and lime if desired and serve alongside the rolls."
   ],
-  "shop": [
-   "Lotte Plaza Market · rice paper, ground pork and chili oil",
-   "Giant Food · broccoli slaw and fresh herbs"
-  ],
   "video": "",
   "ready": true,
   "book": 34
@@ -1109,9 +1011,6 @@ window.RECIPES=[
    "Space the wings on the rack. Roast 35–45 minutes, turning halfway, until browned and at least 165°F in the thickest part away from the bone.",
    "Gently warm the honey with the remaining ½ tsp garlic powder until runny. Toss with the hot wings and return to the oven for 2–3 minutes to glaze."
   ],
-  "shop": [
-   "Giant Food · chicken and pantry seasonings"
-  ],
   "video": "",
   "ready": true,
   "book": 35
@@ -1140,9 +1039,6 @@ window.RECIPES=[
    "Put the thighs and pickle brine in a sealed food bag. Refrigerate for 24 hours.",
    "Discard the brine. Pat the chicken dry and rub with oil, garlic powder and pepper.",
    "Air-fry in a single layer at 380°F for about 15–20 minutes, turning halfway, until the thickest part reaches 165°F. Work in batches as needed."
-  ],
-  "shop": [
-   "Giant Food · chicken and pantry seasonings"
   ],
   "video": "",
   "ready": true,
@@ -1179,9 +1075,6 @@ window.RECIPES=[
    "Heat the remaining oil. Sauté the garlic briefly, then add the chicken, herbs, salt and pepper. Cook until browned and the chicken reaches 165°F.",
    "Stir in the extra ¼ cup coconut milk and lemon juice. Spoon the chicken and sauce over the crisp polenta cakes."
   ],
-  "shop": [
-   "Whole Foods Market · polenta, canned coconut milk and chicken"
-  ],
   "video": "",
   "ready": true,
   "book": 39
@@ -1215,9 +1108,6 @@ window.RECIPES=[
    "For the oven method, heat the oven to 400°F and line a sheet pan with parchment.",
    "Gently combine the chicken, egg, garlic, onion, herbs, crumbs, optional Parmesan and seasonings. Roll into 1½-inch balls.",
    "Bake on the sheet pan for 18–20 minutes. Or heat olive oil in a skillet over medium heat and pan-fry 5–7 minutes per side. Check that the centers reach 165°F."
-  ],
-  "shop": [
-   "Whole Foods Market · ground chicken and gluten-free breadcrumbs"
   ],
   "video": "",
   "ready": true,
@@ -1257,9 +1147,6 @@ window.RECIPES=[
    "Stir in the cashew cream, spinach, romaine and half the basil. Once the greens wilt, spoon the vegetables and sauce over the chicken.",
    "Bake for 20–25 minutes, until the sauce bubbles and the thickest piece of chicken reaches 165°F. Finish with the remaining basil."
   ],
-  "shop": [
-   "Trader Joe’s · chicken thighs, produce and olive oil"
-  ],
   "video": "",
   "ready": true,
   "book": 41
@@ -1298,10 +1185,6 @@ window.RECIPES=[
    "Add the broccoli and water, cover and steam for 2–3 minutes.",
    "Return the chicken to the skillet. Toss for 2–3 minutes, until the glaze thickens and the chicken reaches 165°F. Top with sesame seeds or green onions if desired."
   ],
-  "shop": [
-   "Giant Food · chicken, broccoli and honey",
-   "Lotte Plaza Market · tamari or soy sauce"
-  ],
   "video": "",
   "ready": true,
   "book": 42
@@ -1337,9 +1220,6 @@ window.RECIPES=[
    "Toss the chicken with 1 tbsp oil, lemon juice, fresh garlic, oregano and remaining salt. Arrange among the potatoes and roast for 10 minutes.",
    "Coat the zucchini with the last 1 tbsp oil and add to the pan. Roast another 10–15 minutes, until the potatoes are crisp and the chicken reaches 165°F."
   ],
-  "shop": [
-   "Trader Joe’s · chicken thighs, produce and olive oil"
-  ],
   "video": "",
   "ready": true,
   "book": 43
@@ -1370,9 +1250,6 @@ window.RECIPES=[
    "Mix the oil, garlic, rosemary and both peppers. Brush over the lamb.",
    "Sear the chops in the skillet for about 4 minutes per side. Move to the grill and char briefly until the center reads 145°F, away from the bone.",
    "Rest at least 3 minutes before serving."
-  ],
-  "shop": [
-   "Whole Foods Market · ask the butcher about the lamb cut, then pick up herbs"
   ],
   "video": "",
   "ready": true,
@@ -1409,9 +1286,6 @@ window.RECIPES=[
    "Heat a skillet over medium-high. Sear the patties for 4–5 minutes per side, until the centers reach 160°F.",
    "Whisk the mayonnaise, mustard and brine. Divide the romaine, tomatoes, pickles, onion and avocado between bowls. Top with the patties and drizzle with sauce."
   ],
-  "shop": [
-   "Trader Joe’s · ground beef, romaine, tomatoes and pickles"
-  ],
   "video": "",
   "ready": true,
   "book": 47
@@ -1441,9 +1315,6 @@ window.RECIPES=[
    "Cover the broccoli and water in a skillet over medium heat. Steam for 3–4 minutes until bright green and just tender. Transfer to a plate.",
    "Raise the heat to medium-high. Add the beef and break it up as it browns, 5–7 minutes, until it reaches 160°F. Drain excess fat.",
    "Stir in the garlic for 30 seconds. Return the broccoli, add tamari and toss for 1 minute. Finish with sesame oil off the heat."
-  ],
-  "shop": [
-   "Lotte Plaza Market · broccoli, tamari, sesame oil and beef"
   ],
   "video": "",
   "ready": true,
@@ -1482,9 +1353,6 @@ window.RECIPES=[
    "Simmer the ketchup, maple sugar, vinegar, Dijon, coconut aminos, oil, onion powder and remaining garlic powder and paprika for 10–15 minutes, stirring often.",
    "Unwrap the ribs, brush with sauce and broil for 5–7 minutes, watching closely. Rest at least 3 minutes before slicing."
   ],
-  "shop": [
-   "Whole Foods Market · pork ribs, maple sugar and spices"
-  ],
   "video": "",
   "ready": true,
   "book": 49
@@ -1519,9 +1387,6 @@ window.RECIPES=[
    "Set the rack fat side up. For a crust, press the breadcrumbs and Parmesan on top. Roast for 15–20 minutes, continuing as needed until the center reaches 145°F.",
    "Tent loosely with foil and rest for 10 minutes. Slice between the bones."
   ],
-  "shop": [
-   "Whole Foods Market · ask the butcher about the lamb cut, then pick up herbs"
-  ],
   "video": "",
   "ready": true,
   "book": 50
@@ -1553,9 +1418,6 @@ window.RECIPES=[
    "Brown the beef in a skillet over medium-high heat, breaking it up until it reaches 160°F. Drain excess fat. Stir in the carrots and celery and cook 5–7 minutes.",
    "Add ½ cup broth and any garlic, thyme or tomato paste. Simmer until thick. Spoon into a baking dish.",
    "Spread the mash on top and rake with a fork. Bake for 20 minutes until bubbling. Broil briefly for golden ridges if desired."
-  ],
-  "shop": [
-   "Lotte Plaza Market · Japanese sweet potatoes, ground beef and vegetables"
   ],
   "video": "",
   "ready": true,
@@ -1590,9 +1452,6 @@ window.RECIPES=[
    "Stir in the potatoes, carrots, celery, garlic, paprika, salt and pepper. Add the broth and bring to a simmer.",
    "Cover and cook over medium-low heat for 12–15 minutes until the potatoes are fork-tender. Add a splash of water if the pan dries out.",
    "Uncover and cook 2–3 minutes to thicken the juices. Finish with lemon."
-  ],
-  "shop": [
-   "Lotte Plaza Market · Japanese sweet potatoes, ground beef and vegetables"
   ],
   "video": "",
   "ready": true,
@@ -1630,10 +1489,6 @@ window.RECIPES=[
    "Shake excess marinade from the ribs and discard the marinade. Sear the ribs in a single layer, in batches, for 2–3 minutes per side, until browned and at least 145°F.",
    "Rest the ribs for 3 minutes. Drizzle sesame oil over the vegetables and top with the ribs."
   ],
-  "shop": [
-   "Lotte Plaza Market · ask for thin flanken ribs, tamari and ginger",
-   "Whole Foods Market · rainbow chard and coconut aminos"
-  ],
   "video": "",
   "ready": true,
   "book": 53
@@ -1665,9 +1520,6 @@ window.RECIPES=[
    "Dissolve the salt in the vinegar, drizzle over the hot rice and fold gently with a slicing motion. Let cool to room temperature.",
    "Set each dry nori sheet shiny side down. With damp hands, spread a thin layer of rice over the rough side, leaving ½–1 inch bare along the top.",
    "Lay cucumber and avocado across the middle. Roll snugly toward the bare edge. Wet that edge to seal, then slice with a damp knife and serve promptly."
-  ],
-  "shop": [
-   "Lotte Plaza Market · short-grain rice, nori and unseasoned rice vinegar"
   ],
   "video": "",
   "ready": true,
@@ -1703,9 +1555,6 @@ window.RECIPES=[
    "Cook or soak the noodles according to the package, usually 3–5 minutes in hot water. Drain, rinse in cold water and drain well again.",
    "Whisk the coconut aminos, lime, tahini, sriracha and chili oil. Add warm water until the dressing pours easily.",
    "Toss the noodles with the cabbage, carrot, cucumber and dressing. Scatter the herbs over the top and serve cool."
-  ],
-  "shop": [
-   "Lotte Plaza Market · rice noodles, herbs and chili oil"
   ],
   "video": "",
   "ready": true,
@@ -1744,9 +1593,6 @@ window.RECIPES=[
    "Heat ½ inch of oil to 350°F. Fry in small batches, about 2–3 minutes per side, until golden and the shrimp are opaque and firm. Drain on a rack.",
    "For the optional sauce, whisk the mayonnaise, sriracha, lime juice and honey or maple syrup."
   ],
-  "shop": [
-   "Whole Foods Market · ask the fish counter about rock shrimp and check the gluten-free aisle for panko"
-  ],
   "video": "",
   "ready": true,
   "book": 56,
@@ -1780,7 +1626,6 @@ window.RECIPES=[
    "Whisk the oil, lemon, lime, garlic and herbs. Season with salt and pepper.",
    "Drizzle the dressing over the fish, add chili if using and serve immediately."
   ],
-  "shop": [],
   "video": "",
   "ready": true,
   "book": 57,
@@ -1817,9 +1662,6 @@ window.RECIPES=[
    "Pat the fillets dry and season. Heat the remaining oil in a skillet over medium-high heat. Sear for 2–3 minutes per side, continuing until each fillet reaches 145°F. Transfer to the vegetables.",
    "Reduce the heat to medium. Add the plant butter, garlic, herbs and lemon juice to the skillet. Bubble for 30 seconds, then spoon over the fish."
   ],
-  "shop": [
-   "Whole Foods Market · fish counter for fillets, then fresh herbs and vegetables"
-  ],
   "video": "",
   "ready": true,
   "book": 58,
@@ -1855,9 +1697,6 @@ window.RECIPES=[
    "Coat fish with remaining oil, garlic, lemon and herbs. Season lightly. Arrange in a baking dish.",
    "Bake the fish for 10–12 minutes, or until each fillet reaches 145°F. Serve with the potatoes and vegetables."
   ],
-  "shop": [
-   "Whole Foods Market · fish counter for fillets, then fresh herbs and vegetables"
-  ],
   "video": "",
   "ready": true,
   "book": 59
@@ -1892,9 +1731,6 @@ window.RECIPES=[
    "Heat oil in a skillet over medium-high. Add sausage and bell pepper. Break up the sausage and cook for 6–8 minutes, until the meat reaches 160°F.",
    "Add garlic and stir for 30 seconds. Reduce heat to medium-low. Stir in oat cream, salt and pepper. Simmer for 2–3 minutes.",
    "Toss in pasta and broccoli, loosening the sauce with the reserved water a spoonful at a time. Add lemon juice off the heat."
-  ],
-  "shop": [
-   "Whole Foods Market · gluten-free pasta, sausage, broccoli and oat cream"
   ],
   "video": "",
   "ready": true,
@@ -1936,9 +1772,6 @@ window.RECIPES=[
    "Push everything aside. Crack the egg into the pan and scramble until set. Add noodles and sauce, tossing until tender. Loosen with water if needed.",
    "Toss in sprouts and scallions for about 1 minute, continuing until the sprouts are cooked through. Finish with peanuts and lime."
   ],
-  "shop": [
-   "Lotte Plaza Market · rice noodles, tamarind, fish sauce and bean sprouts"
-  ],
   "video": "",
   "ready": true,
   "book": 61,
@@ -1977,9 +1810,6 @@ window.RECIPES=[
    "Meanwhile, sauté onion and remaining garlic in the remaining oil over medium heat. Add cabbage and beans and cook 5–7 minutes. Add tomatoes and cook until blistered.",
    "Wilt the greens in the pan. Finish with the remaining ginger and lemon juice, salt and pepper. Serve the salmon over the vegetables."
   ],
-  "shop": [
-   "Whole Foods Market · salmon, green beans, cabbage and fresh ginger"
-  ],
   "video": "",
   "ready": true,
   "book": 62
@@ -2011,9 +1841,6 @@ window.RECIPES=[
    "Mix the corn, artichokes, tomatoes and onion in a wide bowl.",
    "Whisk the oil with garlic powder, salt and pepper. Toss with the vegetables and let stand 10 minutes.",
    "Fold in the basil just before serving."
-  ],
-  "shop": [
-   "Trader Joe’s · sweet corn, artichoke hearts, tomatoes and basil"
   ],
   "video": "",
   "ready": true,
@@ -2047,9 +1874,6 @@ window.RECIPES=[
    "Stir together cashew yogurt, lime juice, chili powder, garlic and salt.",
    "Brush the warm corn with the yogurt sauce and sprinkle with nutritional yeast and cilantro if using."
   ],
-  "shop": [
-   "Whole Foods Market · fresh corn, plain cashew yogurt and lime"
-  ],
   "video": "",
   "ready": true,
   "book": 65
@@ -2081,9 +1905,6 @@ window.RECIPES=[
    "Fold in onion, cilantro and jalapeño if using. Taste with a chip before adding more salt.",
    "Serve right away with the remaining chips."
   ],
-  "shop": [
-   "Giant Food · avocados, limes and tortilla chips"
-  ],
   "video": "",
   "ready": true,
   "book": 66
@@ -2114,10 +1935,6 @@ window.RECIPES=[
    "Boil corn in a large pot of water for 4–6 minutes until tender. Drain and pat dry.",
    "Stir together coconut yogurt, 1 tbsp lime juice, chili garlic paste and maple syrup.",
    "Brush the warm corn with the sauce. Top with crushed peanuts, basil and lime zest. Add the remaining lime juice to taste."
-  ],
-  "shop": [
-   "Lotte Plaza Market · Thai basil and chili garlic paste",
-   "Whole Foods Market · corn and plain coconut yogurt"
   ],
   "video": "",
   "ready": true,
@@ -2152,9 +1969,6 @@ window.RECIPES=[
    "Whisk tahini, lemon juice, garlic and cumin. Add cold water 1 tbsp at a time until the sauce is smooth enough to spread.",
    "Brush the corn with tahini sauce. Scatter the olives, parsley and za’atar on top."
   ],
-  "shop": [
-   "MOM’s Organic Market · corn, tahini and spices"
-  ],
   "video": "",
   "ready": true,
   "book": 69
@@ -2187,9 +2001,6 @@ window.RECIPES=[
    "Whisk the yogurt with lemon juice, garam masala, turmeric and sea salt until evenly golden.",
    "Brush the sauce over the warm corn. Finish with cilantro and chili flakes."
   ],
-  "shop": [
-   "Whole Foods Market · corn, garam masala and coconut yogurt"
-  ],
   "video": "",
   "ready": true,
   "book": 70
@@ -2221,9 +2032,6 @@ window.RECIPES=[
    "Mash the miso and ginger together. Gradually whisk in rice vinegar and sesame oil to make a smooth glaze.",
    "Brush a thin coat over each ear while warm. Sprinkle with sesame seeds or furikake and sliced scallions."
   ],
-  "shop": [
-   "Lotte Plaza Market · white miso, sesame oil, corn and scallions"
-  ],
   "video": "",
   "ready": true,
   "book": 71
@@ -2254,9 +2062,6 @@ window.RECIPES=[
    "Heat the oven to 400°F. Slice the squash, seed the peppers and cut them into strips.",
    "Arrange the squash, peppers and tomatoes on a baking sheet. Toss with olive oil, salt, pepper, garlic powder and thyme, then spread in a single layer.",
    "Roast for 25–30 minutes, until tender and golden at the edges. Top with a cooked egg, herbs or cheese if desired."
-  ],
-  "shop": [
-   "MOM’s Organic Market · seasonal pattypan squash, peppers and tomatoes"
   ],
   "video": "",
   "ready": true,
@@ -2292,9 +2097,6 @@ window.RECIPES=[
    "Season with salt, pepper and herbs. Fold in cooked grains if desired, then fill the shell. Spoon any extra filling around the squash in a baking dish.",
    "Add your preferred toppings. Bake for 25–30 minutes or until the squash is fork-tender."
   ],
-  "shop": [
-   "MOM’s Organic Market · seasonal pattypan squash, peppers and tomatoes"
-  ],
   "video": "",
   "ready": true,
   "book": 73
@@ -2327,10 +2129,6 @@ window.RECIPES=[
    "Beat the eggs in a large bowl. Mix in the vegetables, both flours, salt and pepper.",
    "Heat a thin layer of oil in a skillet over medium heat. Drop in 2–3 tbsp per latke and flatten with a spatula.",
    "Fry for 3–4 minutes per side until crisp and golden. Drain on a rack. Keep the finished latkes warm in a 250°F oven as you cook the rest."
-  ],
-  "shop": [
-   "Giant Food · potatoes, onions and eggs",
-   "Lotte Plaza Market · rice flour and tapioca starch"
   ],
   "video": "",
   "ready": true,
@@ -2370,9 +2168,6 @@ window.RECIPES=[
    "Turn the potatoes. Toss squash and peppers with 1 tbsp oil and the remaining garlic. Add to the pans and roast another 15–20 minutes, adding the tomatoes for the final 10 minutes.",
    "Toss cucumber with the last 1 tbsp oil, lemon juice, remaining herbs, salt and pepper. Spoon over the roasted vegetables."
   ],
-  "shop": [
-   "Trader Joe’s · potatoes, summer vegetables and herbs"
-  ],
   "video": "",
   "ready": true,
   "book": 75
@@ -2399,10 +2194,6 @@ window.RECIPES=[
    "Toast the sesame seeds in a dry skillet over medium heat for 3–5 minutes, stirring constantly. Let cool slightly.",
    "Process the seeds in a food processor for 1–2 minutes until crumbly.",
    "With the motor running, drizzle in the oil 1 tbsp at a time, scraping down the sides as needed, until smooth. Add salt if desired and refrigerate in a sealed jar."
-  ],
-  "shop": [
-   "Lotte Plaza Market · sesame seeds",
-   "Giant Food · mild olive oil"
   ],
   "video": "",
   "ready": true,
@@ -2439,9 +2230,6 @@ window.RECIPES=[
    "Bring to a gentle simmer and cook for 10–15 minutes, stirring often, until thick and glossy.",
    "Taste for salt, pepper and heat. Brush over cooked ribs or use as a pizza sauce."
   ],
-  "shop": [
-   "Whole Foods Market · maple sugar, vinegar, mustard and spices"
-  ],
   "video": "",
   "ready": true,
   "book": 78
@@ -2473,9 +2261,6 @@ window.RECIPES=[
    "Roughly chop the cilantro and scallions.",
    "Put the herbs, garlic, oil, vinegar or lime juice, chili flakes if using, salt and pepper in a food processor.",
    "Pulse until the sauce comes together but still has some texture. Taste and adjust the acidity, oil or seasoning."
-  ],
-  "shop": [
-   "Trader Joe’s · fresh herbs, garlic, citrus and oil"
   ],
   "video": "",
   "ready": true,
@@ -2510,9 +2295,6 @@ window.RECIPES=[
    "Blend until creamy, scraping down the sides as needed.",
    "For a thinner sauce, add a little water. Taste and adjust the lime and salt before serving."
   ],
-  "shop": [
-   "Trader Joe’s · fresh herbs, garlic, citrus and oil"
-  ],
   "video": "",
   "ready": true,
   "book": 80
@@ -2544,9 +2326,6 @@ window.RECIPES=[
    "Place basil, chives, 2 tbsp tarragon, garlic, olive oil and lemon juice in a blender.",
    "Blend until smooth. Taste before adding any remaining tarragon, as a little goes a long way.",
    "Season with salt, pepper and the optional chili flakes. Spoon over roasted vegetables or serve as a dip."
-  ],
-  "shop": [
-   "Trader Joe’s · fresh herbs, garlic, citrus and oil"
   ],
   "video": "",
   "ready": true,
@@ -2586,10 +2365,6 @@ window.RECIPES=[
    "Spread in the loaf pan or divide among muffin cups. Bake 45–55 minutes for a loaf or 20–25 minutes for muffins, until a tester comes out clean.",
    "Cool on a rack. Slice the cooled loaf before freezing individual portions."
   ],
-  "shop": [
-   "MOM’s Organic Market · flax meal, almond flour and goji berries",
-   "Bob’s Red Mill · oat flour"
-  ],
   "video": "",
   "ready": true,
   "book": 83
@@ -2627,10 +2402,6 @@ window.RECIPES=[
    "Beat the eggs with the applesauce, remaining oil, milk and vanilla. Fold into the dry ingredients.",
    "Fill the cups about three-quarters full and scatter the streusel over them. Bake 18–22 minutes, until a tester comes out clean. Cool 5–10 minutes before removing."
   ],
-  "shop": [
-   "King Arthur Baking · gluten-free flour blend",
-   "Whole Foods Market · remaining baking ingredients"
-  ],
   "video": "",
   "ready": true,
   "book": 84
@@ -2661,10 +2432,6 @@ window.RECIPES=[
    "Whisk the flours, water, egg if using, salt and oil until smooth. If the batter is too thick to swirl, add water 1–2 tbsp at a time.",
    "Lightly oil a nonstick skillet over medium heat. Stir the batter, add about ¼ cup to the pan and immediately swirl into a thin layer.",
    "Cook 1–2 minutes, until the edges lift and the center starts to turn translucent. Flip and cook about 30 seconds more. Repeat with the remaining batter."
-  ],
-  "shop": [
-   "Lotte Plaza Market · tapioca and rice flours",
-   "MOM’s Organic Market · almond flour"
   ],
   "video": "",
   "ready": true,
@@ -2702,10 +2469,6 @@ window.RECIPES=[
    "Fold in ½ cup of the walnuts. Spoon the batter into the pan, then scatter the remaining ¼ cup of nuts on top.",
    "Start checking at 35 minutes. Bake until a toothpick comes out with moist crumbs and no wet batter. Cool in the pan 15 minutes before lifting out."
   ],
-  "shop": [
-   "Bob’s Red Mill · oat flour",
-   "Trader Joe’s · ripe bananas and walnuts"
-  ],
   "video": "",
   "ready": true,
   "book": 86
@@ -2740,10 +2503,6 @@ window.RECIPES=[
    "Whisk the almond flour, sugar, cocoa, baking soda and salt. In a second bowl, mix the eggs or thickened flax mixture with the applesauce, oil, milk and vanilla.",
    "Stir the wet mixture into the dry ingredients. Fold in the chocolate chips. Fill each liner three-quarters full.",
    "Bake 18–22 minutes, until a toothpick inserted away from the chocolate comes out clean. Cool 5–10 minutes in the pan."
-  ],
-  "shop": [
-   "MOM’s Organic Market · almond flour, cocoa and coconut sugar",
-   "Enjoy Life · dairy-free chips"
   ],
   "video": "",
   "ready": true,
@@ -2780,9 +2539,6 @@ window.RECIPES=[
    "Heat the oven to 350°F. Shape the dough into small rolls or press into a flatbread on a parchment-lined sheet pan.",
    "Bake 20–25 minutes, until lightly golden and set in the center."
   ],
-  "shop": [
-   "MOM’s Organic Market · almond flour, coconut flour and ground flaxseed"
-  ],
   "video": "",
   "ready": true,
   "book": 88
@@ -2818,9 +2574,6 @@ window.RECIPES=[
    "Shape into rolls with damp hands on a parchment-lined tray. Cover and let rise for 1–1½ hours.",
    "Heat the oven to 375°F. Bake for 25–30 minutes, until golden and set. Let cool before opening."
   ],
-  "shop": [
-   "Whole Foods Market · gluten-free flour suitable for yeast dough, tapioca and yeast"
-  ],
   "video": "",
   "ready": true,
   "book": 89
@@ -2851,10 +2604,6 @@ window.RECIPES=[
    "Whisk the flour, baking powder, salt and xanthan gum if needed. Cut the cold plant butter or solid coconut oil into the flour until crumbly.",
    "Gradually stir in the milk until a soft dough forms. Drop 1–2 tbsp portions into gently simmering soup, leaving room to expand.",
    "Cover and simmer 15 minutes without lifting the lid. Split the largest dumpling to check for a fluffy center with no wet dough. Simmer longer if needed."
-  ],
-  "shop": [
-   "King Arthur Baking · gluten-free flour blend",
-   "Whole Foods Market · remaining baking ingredients"
   ],
   "video": "",
   "ready": true,
@@ -2895,10 +2644,6 @@ window.RECIPES=[
    "Fill the pans about three-quarters full. Start checking at 30–35 minutes. Tent with foil if the tops brown before the centers set.",
    "When a toothpick comes out with just a few crumbs, remove from the oven. Cool completely in the pans."
   ],
-  "shop": [
-   "MOM’s Organic Market · vegetables, ground flaxseed and almond flour",
-   "Bob’s Red Mill · oat flour"
-  ],
   "video": "",
   "ready": true,
   "book": 91
@@ -2936,10 +2681,6 @@ window.RECIPES=[
    "Lightly oil a nonstick skillet over medium heat. Spoon in ¼ cup of batter per pancake and flatten gently.",
    "Cook 2–3 minutes per side, until golden with firm, cooked centers. Repeat with the remaining batter."
   ],
-  "shop": [
-   "MOM’s Organic Market · vegetables, ground flaxseed and almond flour",
-   "Bob’s Red Mill · oat flour"
-  ],
   "video": "",
   "ready": true,
   "book": 92
@@ -2974,10 +2715,6 @@ window.RECIPES=[
    "Whisk the mashed banana, egg, oil, optional maple syrup and vanilla together.",
    "Stir in the oat flour, baking powder, cinnamon and salt. Fold in the walnuts and divide the batter among the four cups.",
    "Bake 18–23 minutes, until a toothpick comes out with a few moist crumbs. Cool 10 minutes."
-  ],
-  "shop": [
-   "Bob’s Red Mill · oat flour",
-   "Trader Joe’s · ripe bananas and walnuts"
   ],
   "video": "",
   "ready": true,
@@ -3016,10 +2753,6 @@ window.RECIPES=[
    "Scoop four mounds onto the pan. Flatten slightly and bake for 16–20 minutes, until golden and firm in the center. Cool before splitting.",
    "Fill each split shortcake with jam, fresh berries and a scoop of ice cream."
   ],
-  "shop": [
-   "King Arthur Baking · gluten-free flour blend",
-   "Whole Foods Market · remaining baking ingredients"
-  ],
   "video": "",
   "ready": true,
   "book": 94
@@ -3055,10 +2788,6 @@ window.RECIPES=[
    "Spread in the pan. Bake 25–30 minutes, until a tester comes out clean. Cool 10 minutes in the pan, then turn out onto a rack to cool completely.",
    "Heat the coconut cream until steaming. Pour over the remaining ½ cup chocolate chips. Let stand 2 minutes, then stir in the remaining tahini and vanilla until smooth.",
    "Let the frosting thicken to a spreadable consistency before covering the cake."
-  ],
-  "shop": [
-   "MOM’s Organic Market · tahini, cacao and baking staples",
-   "Hu Kitchen · dark chocolate"
   ],
   "video": "",
   "ready": true,
@@ -3097,10 +2826,6 @@ window.RECIPES=[
    "Stir the topping’s tahini and maple syrup together. Add oats, flour, optional sugar and flaky salt. Crumble over the brownies and add seeds or walnuts if desired.",
    "Bake for 22–26 minutes until the edges are set. Let cool for at least 10 minutes before slicing."
   ],
-  "shop": [
-   "MOM’s Organic Market · tahini, cacao and baking staples",
-   "Hu Kitchen · dark chocolate"
-  ],
   "video": "",
   "ready": true,
   "book": 97
@@ -3137,10 +2862,6 @@ window.RECIPES=[
    "Fry in small batches for 1–2 minutes per side, until golden and cooked through. Allow the oil to return to 350°F between batches.",
    "Drain briefly on a rack and turn in cinnamon sugar while warm."
   ],
-  "shop": [
-   "King Arthur Baking · gluten-free flour blend",
-   "Whole Foods Market · remaining baking ingredients"
-  ],
   "video": "",
   "ready": true,
   "book": 98
@@ -3172,10 +2893,6 @@ window.RECIPES=[
    "Stir together the oat flour, oats, oil, 2 tbsp maple syrup and a second pinch of salt. Pinch into loose clusters and distribute over the apples.",
    "Bake 30–35 minutes, until the topping is golden and the fruit is tender and bubbling. Let cool slightly before serving."
   ],
-  "shop": [
-   "Trader Joe’s · apples, maple syrup and oats",
-   "Bob’s Red Mill · oat flour"
-  ],
   "video": "",
   "ready": true,
   "book": 99
@@ -3204,9 +2921,6 @@ window.RECIPES=[
    "Combine crumbs, sugar, optional cinnamon and salt. Stir in the butter until the mixture resembles wet sand.",
    "Press firmly across the bottom and up the sides of a 9-inch pie dish.",
    "For a baked crust, bake at 350°F for 8–10 minutes, until lightly golden. Cool completely. For a no-bake filling, you can instead chill the pressed crust for 30 minutes."
-  ],
-  "shop": [
-   "Whole Foods Market · gluten-free graham crackers and plant butter"
   ],
   "video": "",
   "ready": true,
@@ -3237,9 +2951,6 @@ window.RECIPES=[
    "Divide half the cake between two glasses. Spoon over half the compote and a little crumble. Repeat, saving a spoonful of crumble for the top.",
    "Add the yogurt, whipped cream or ice cream. Finish with fresh berries and the reserved crumble, then serve right away."
   ],
-  "shop": [
-   "Whole Foods Market · chilled dairy-free toppings and dessert ingredients"
-  ],
   "video": "",
   "ready": true,
   "book": 101
@@ -3266,9 +2977,6 @@ window.RECIPES=[
    "Chill a mixing bowl and whisk for 10 minutes.",
    "Beat the cold cream on medium speed until it starts to thicken. Add the maple syrup and vanilla.",
    "Beat just until the whisk leaves soft peaks. Stop before the cream turns grainy. Spoon over cake or berries, or refrigerate until serving."
-  ],
-  "shop": [
-   "Whole Foods Market · chilled dairy-free toppings and dessert ingredients"
   ],
   "video": "",
   "ready": true,
@@ -3302,10 +3010,6 @@ window.RECIPES=[
    "Shape roughly ¼ cup per cookie into tall mounds. Space them out on a lined sheet pan and chill 20–30 minutes. Heat the oven to 375°F.",
    "Bake 10–13 minutes. If still wet in the middle, bake another 2–3 minutes, until set. Cool on the pan for at least 10 minutes."
   ],
-  "shop": [
-   "Whole Foods Market · gluten-free pancake mix and plant butter",
-   "Enjoy Life · chocolate chips"
-  ],
   "video": "",
   "ready": true,
   "book": 106
@@ -3338,10 +3042,6 @@ window.RECIPES=[
    "Stir in the dry ingredients. Fold in chocolate and nuts. Chill the dough for 20–30 minutes.",
    "Heat the oven to 375°F. Make tall ¼-cup mounds on a parchment-lined tray, spaced well apart.",
    "Bake 10–13 minutes, until edges are set. Let cool on the tray for 10 minutes."
-  ],
-  "shop": [
-   "Bob’s Red Mill · oat flour",
-   "Whole Foods Market · nut butter or baking staples and chocolate"
   ],
   "video": "",
   "ready": true,
@@ -3378,10 +3078,6 @@ window.RECIPES=[
    "Stir the wet and dry mixtures together. Work in the peanut butter and fold in the chocolate chips.",
    "Scoop 2 tbsp per cookie onto the pan and flatten slightly. Bake 9–11 minutes, until the edges are golden. Cool 5 minutes."
   ],
-  "shop": [
-   "Bob’s Red Mill · oat flour",
-   "Whole Foods Market · nut butter or baking staples and chocolate"
-  ],
   "video": "",
   "ready": true,
   "book": 108
@@ -3415,10 +3111,6 @@ window.RECIPES=[
    "Beat the egg with the vanilla and fold into the crumbs. Add milk by the teaspoon until a soft dough forms. Gently fold in the strawberries.",
    "Drop rounded tablespoonfuls 2 inches apart on the sheet. Bake 12–16 minutes, until the bottoms are golden and the tops feel set. Cool on a rack."
   ],
-  "shop": [
-   "King Arthur Baking · gluten-free flour blend",
-   "Whole Foods Market · remaining baking ingredients"
-  ],
   "video": "",
   "ready": true,
   "book": 110
@@ -3449,9 +3141,6 @@ window.RECIPES=[
    "Whisk the two ready-to-eat flours with the salt.",
    "Stir in the maple syrup, coconut oil and vanilla until a dough forms. Fold in the chocolate chips.",
    "Scoop onto parchment and refrigerate for about 30 minutes, until firm."
-  ],
-  "shop": [
-   "MOM’s Organic Market · nut butter and sweetener. Check for flour explicitly labeled ready to eat"
   ],
   "video": "",
   "ready": true,
@@ -3485,9 +3174,6 @@ window.RECIPES=[
    "Fold in any chocolate chips, chia or flax. Roll into small balls.",
    "Refrigerate for at least 30 minutes to firm up."
   ],
-  "shop": [
-   "MOM’s Organic Market · nut butter and sweetener. Check for flour explicitly labeled ready to eat"
-  ],
   "video": "",
   "ready": true,
   "book": 112,
@@ -3519,9 +3205,6 @@ window.RECIPES=[
    "Mix the nut butter with the syrup and vanilla until smooth.",
    "Stir in the cocoa, ready-to-eat flour and salt. Fold in the chocolate chips if using.",
    "Serve by the spoonful or refrigerate for a firmer texture."
-  ],
-  "shop": [
-   "MOM’s Organic Market · nut butter and sweetener. Check for flour explicitly labeled ready to eat"
   ],
   "video": "",
   "ready": true,
@@ -3558,10 +3241,6 @@ window.RECIPES=[
    "Stir the wet mixture into the dry, then fold in the chocolate chips and any other mix-ins.",
    "Drop tablespoonfuls of dough 2 inches apart. Bake for 10–12 minutes, until the edges are golden. Cool briefly on the pan before moving to a rack."
   ],
-  "shop": [
-   "Bob’s Red Mill · oat flour",
-   "Whole Foods Market · nut butter or baking staples and chocolate"
-  ],
   "video": "",
   "ready": true,
   "book": 114
@@ -3595,9 +3274,6 @@ window.RECIPES=[
    "Wait 5 minutes for the powder to hydrate. Stir in more milk, 1 tsp at a time, until the dough is soft enough to scoop.",
    "Fold in the chocolate chips. Serve by the spoonful or chill for 15 minutes for a firmer bite."
   ],
-  "shop": [
-   "MOM’s Organic Market · nut butter and sweetener. Check for flour explicitly labeled ready to eat"
-  ],
   "video": "",
   "ready": true,
   "book": 115,
@@ -3630,9 +3306,6 @@ window.RECIPES=[
    "Mix in the ready-to-eat flour and salt. If the dough feels dry, add almond milk 1 tsp at a time.",
    "Fold in the chocolate chips. Serve immediately or chill for 10–15 minutes."
   ],
-  "shop": [
-   "MOM’s Organic Market · nut butter and sweetener. Check for flour explicitly labeled ready to eat"
-  ],
   "video": "",
   "ready": true,
   "book": 116,
@@ -3663,9 +3336,6 @@ window.RECIPES=[
    "Add the powdered sweetener, vanilla and salt. Beat in the almond milk a little at a time, just until fluffy and spreadable.",
    "Chill for 10 minutes before sandwiching between cookies."
   ],
-  "shop": [
-   "Whole Foods Market · coconut cream or coconut butter, vanilla and sweetener"
-  ],
   "video": "",
   "ready": true,
   "book": 117
@@ -3695,9 +3365,6 @@ window.RECIPES=[
    "Blend with maple syrup, coconut cream, vanilla and salt until silky, scraping down the sides as needed.",
    "Refrigerate until thick enough to spread between cooled cookies."
   ],
-  "shop": [
-   "Whole Foods Market · coconut cream or coconut butter, vanilla and sweetener"
-  ],
   "video": "",
   "ready": true,
   "book": 118
@@ -3724,9 +3391,6 @@ window.RECIPES=[
   "steps": [
    "Scoop the thick coconut cream into a cold bowl. Add sweetener, vanilla and salt.",
    "Whip for 1–2 minutes until light and fluffy. Chill until ready to fill the cookies."
-  ],
-  "shop": [
-   "Whole Foods Market · coconut cream or coconut butter, vanilla and sweetener"
   ],
   "video": "",
   "ready": true,
@@ -3762,10 +3426,6 @@ window.RECIPES=[
    "Scoop 1½ tbsp of dough per cookie, roll into balls and gently flatten on the pan.",
    "Bake 9–11 minutes, until the edges are set and the centers are still soft. Leave on the pan for 10 minutes to firm up."
   ],
-  "shop": [
-   "Bob’s Red Mill · oat flour",
-   "Whole Foods Market · nut butter or baking staples and chocolate"
-  ],
   "video": "",
   "ready": true,
   "book": 120
@@ -3794,10 +3454,6 @@ window.RECIPES=[
    "Spoon half into the liners, pushing a little up the sides. Chill for 10 minutes.",
    "Stir the peanut butter and protein powder together. Divide among the shells. Top each with ½ tsp hazelnut spread.",
    "Spoon the remaining chocolate over each cup. Chill for 25 minutes or until firm."
-  ],
-  "shop": [
-   "Hu Kitchen · chocolate",
-   "Whole Foods Market · peanut butter and hazelnut spread"
   ],
   "video": "",
   "ready": true,
@@ -3833,10 +3489,6 @@ window.RECIPES=[
    "For peanut, mix the oats, protein powder and chocolate chips. Work in the peanut butter and agave or honey.",
    "Squeeze the mixture together, roll into small balls and refrigerate until firm."
   ],
-  "shop": [
-   "MOM’s Organic Market · oats, seeds and nut butter",
-   "Enjoy Life · chocolate chips"
-  ],
   "video": "",
   "ready": true,
   "book": 123
@@ -3866,9 +3518,6 @@ window.RECIPES=[
    "Stir the peanut butter and applesauce together. Mix in the protein powder and almond flour.",
    "Stir in the almond milk a little at a time for a soft, rollable dough. Fold in the chocolate chips. Add a little more almond flour if sticky.",
    "Chill for 15–30 minutes. Roll into 1-inch balls and keep chilled."
-  ],
-  "shop": [
-   "Whole Foods Market · peanut butter and applesauce. Use only ready-to-eat almond flour"
   ],
   "video": "",
   "ready": true,
@@ -3906,10 +3555,6 @@ window.RECIPES=[
    "Press into the pan. Sprinkle with chips, seeds and any optional toppings, then press lightly.",
    "Bake for 18–22 minutes, until the edges are golden and the center is set. Cool completely before cutting."
   ],
-  "shop": [
-   "Whole Foods Market · gluten-free oats, pretzels and oat butter",
-   "Enjoy Life · chocolate chips"
-  ],
   "video": "",
   "ready": true,
   "book": 125
@@ -3944,10 +3589,6 @@ window.RECIPES=[
    "Spread over the shortbread, press in the peanuts and freeze for 30 minutes. Cut into bars.",
    "Melt the chocolate in 20-second bursts, stirring often. Coat the bars, then chill on parchment until firm."
   ],
-  "shop": [
-   "Bob’s Red Mill · oat flour",
-   "Trader Joe’s · Medjool dates, peanuts and dark chocolate"
-  ],
   "video": "",
   "ready": true,
   "book": 128
@@ -3974,10 +3615,6 @@ window.RECIPES=[
    "Core the apples. Cut crosswise into ½-inch rings and pat dry so the chocolate will stick.",
    "Microwave the chocolate in 20-second bursts, stirring until smooth. Dip one side of each ring and lay it on parchment.",
    "Add toppings while the chocolate is soft. Chill for 10–15 minutes and serve."
-  ],
-  "shop": [
-   "Trader Joe’s · crisp apples and nuts",
-   "Hu Kitchen · chocolate"
   ],
   "video": "",
   "ready": true,
@@ -4008,9 +3645,6 @@ window.RECIPES=[
    "Melt the chocolate in 20-second microwave bursts, stirring between each. Dip the dates and place them on parchment.",
    "Sprinkle with crushed raspberries and pistachios while wet. Chill for 20 minutes."
   ],
-  "shop": [
-   "Trader Joe’s · dates, dried cherries, freeze-dried berries and pistachios"
-  ],
   "video": "",
   "ready": true,
   "book": 132
@@ -4039,9 +3673,6 @@ window.RECIPES=[
    "Slit the dates lengthwise and remove the pits.",
    "Stir the hazelnut butter, espresso powder and syrup together until smooth.",
    "Fill each date with about 1 tsp of the mixture. Press chopped hazelnuts on top. Chill for 10 minutes to firm the filling."
-  ],
-  "shop": [
-   "MOM’s Organic Market · Medjool dates, nuts and spreads"
   ],
   "video": "",
   "ready": true,
@@ -4072,9 +3703,6 @@ window.RECIPES=[
    "Cut a slit down one side of each date and remove the pits.",
    "Whisk the tahini, maple syrup, matcha and salt until thick and smooth.",
    "Spoon about 1 tsp into each date and press pistachios onto the filling. Chill briefly if needed."
-  ],
-  "shop": [
-   "MOM’s Organic Market · Medjool dates, nuts and spreads"
   ],
   "video": "",
   "ready": true,
@@ -4109,10 +3737,6 @@ window.RECIPES=[
    "Melt the remaining chocolate and optional oil in 20-second microwave bursts, stirring between each. Drizzle over the dates on a parchment-lined tray.",
    "Chill for 15–20 minutes until the chocolate sets. Keep refrigerated."
   ],
-  "shop": [
-   "Whole Foods Market · dates and nut butter. Check for ready-to-eat flour",
-   "Enjoy Life · mini chocolate chips"
-  ],
   "video": "",
   "ready": true,
   "book": 135
@@ -4145,10 +3769,6 @@ window.RECIPES=[
    "Open each date along one side, fill with about 1 tsp of brownie batter and press gently closed.",
    "Melt the chocolate with optional oil in 20-second microwave bursts, stirring often. Drizzle over the dates on a lined tray and chill for 15–20 minutes."
   ],
-  "shop": [
-   "Whole Foods Market · dates and nut butter. Check for ready-to-eat flour",
-   "Enjoy Life · mini chocolate chips"
-  ],
   "video": "",
   "ready": true,
   "book": 136
@@ -4179,10 +3799,6 @@ window.RECIPES=[
    "Mix the cherries, walnuts, maple syrup and cinnamon until the pieces stick together.",
    "Open the dates along one side, tuck about 1 tsp of filling into each and pinch together.",
    "Microwave the chocolate with the optional oil in 20-second bursts, stirring between each. Drizzle over the dates on parchment. Refrigerate for 15–20 minutes."
-  ],
-  "shop": [
-   "Trader Joe’s · dates, dried cherries and walnuts",
-   "Enjoy Life · chocolate chips"
   ],
   "video": "",
   "ready": true,
@@ -4215,10 +3831,6 @@ window.RECIPES=[
    "Combine the sugar, syrup, remaining water and salt in a deep saucepan over medium heat. Boil until a candy thermometer reads 240°F, about 8–10 minutes.",
    "With the mixer on low, slowly stream the hot syrup down the bowl wall, away from the whisk. Whip on high for 8–10 minutes until thick and fluffy. Beat in vanilla for 30 seconds.",
    "Spread into the pan and dust the top. Set at room temperature for 4–6 hours or overnight. Cut and dust the sides."
-  ],
-  "shop": [
-   "Giant Food · unflavored gelatin, honey and vanilla",
-   "MOM’s Organic Market · coconut sugar"
   ],
   "video": "",
   "ready": true,
@@ -4253,10 +3865,6 @@ window.RECIPES=[
    "With the mixer on low, slowly pour syrup down the bowl wall, away from the whisk. Whip on high for 8–10 minutes. Beat in vanilla for 30 seconds.",
    "Quickly fold in cereal and optional coconut. Press gently into the pan. Leave for 2–4 hours to set, then slice."
   ],
-  "shop": [
-   "Giant Food · unflavored gelatin, honey and vanilla",
-   "MOM’s Organic Market · coconut sugar"
-  ],
   "video": "",
   "ready": true,
   "book": 139
@@ -4285,10 +3893,6 @@ window.RECIPES=[
    "Heat the oven to 375°F. Spread the chocolate in a shallow 6-inch ovenproof skillet and cover with the marshmallows.",
    "Bake for 6–9 minutes, watching closely, until the chocolate softens and the marshmallows turn golden.",
    "Rest the skillet on a trivet for 3 minutes. Serve warm with the fruit and cookies."
-  ],
-  "shop": [
-   "Whole Foods Market · berries and gluten-free cookies",
-   "Target · marshmallows"
   ],
   "video": "",
   "ready": true,
@@ -4324,10 +3928,6 @@ window.RECIPES=[
    "Spread caramel over the base. Press peanuts on top, freeze for 20–30 minutes and cut into bars.",
    "Melt the chocolate with the last 1 tbsp oil, stirring often. Dip the cold bars, place on parchment and chill until set."
   ],
-  "shop": [
-   "Whole Foods Market · dates, peanuts and nut butter. Use ready-to-eat almond flour",
-   "Hu Kitchen · chocolate coating"
-  ],
   "video": "",
   "ready": true,
   "book": 141
@@ -4355,10 +3955,6 @@ window.RECIPES=[
    "Split and pit the dates. Arrange cut side up in a tight rectangle on parchment. Cover with another sheet and press flat with a rolling pin. Remove the top paper.",
    "Melt the chocolate in 20-second microwave bursts. Spread evenly over the dates and sprinkle with pistachios and goji berries.",
    "Freeze for 20–30 minutes until firm. Break into pieces and keep chilled."
-  ],
-  "shop": [
-   "MOM’s Organic Market · dates, pistachios and goji berries",
-   "Hu Kitchen · dark chocolate"
   ],
   "video": "",
   "ready": true,
@@ -4392,10 +3988,6 @@ window.RECIPES=[
    "Set the bananas upright in foil cradles on a tray. Spoon batter into the openings. Scatter the remaining chips on top.",
    "Bake for 18–24 minutes until a toothpick in the filling comes out clean. Cool for 5 minutes and scoop out bites with a spoon. Discard the peel."
   ],
-  "shop": [
-   "Bob’s Red Mill · oat flour",
-   "Trader Joe’s · bananas, almond butter and chocolate"
-  ],
   "video": "",
   "ready": true,
   "book": 144
@@ -4422,11 +4014,6 @@ window.RECIPES=[
    "Heat the oven to 350°F. Place 8 Sweet Thins on a lined baking sheet. Top each with a chocolate square and a marshmallow.",
    "Bake for 3–5 minutes until the marshmallows soften and puff. Remove before the cookies darken.",
    "Press a second Sweet Thin on top of each and let cool for a minute before eating."
-  ],
-  "shop": [
-   "Simple Mills · Honey Cinnamon Sweet Thins",
-   "Target · Dandies minis",
-   "Hu Kitchen · chocolate"
   ],
   "video": "",
   "ready": true,
@@ -4455,10 +4042,6 @@ window.RECIPES=[
    "Soak dates in hot water for 10 minutes. Drain and blend with the coconut cream until very smooth.",
    "Warm the mixture in a small saucepan until steaming. Take off the heat and pour over the chopped chocolate.",
    "Wait 2 minutes, then whisk from the center until glossy. Serve warm with the fruit for dipping."
-  ],
-  "shop": [
-   "Hu Kitchen · dark chocolate",
-   "Whole Foods Market · coconut cream, dates and berries"
   ],
   "video": "",
   "ready": true,
@@ -4490,9 +4073,6 @@ window.RECIPES=[
    "Spread the second softened pint on top. Add the remaining dough and drizzle with chocolate. Cover and freeze for at least 6 hours.",
    "Remove the pan ring and let the cake stand for 5 minutes. Slice with a warm, dry knife."
   ],
-  "shop": [
-   "Whole Foods Market · dairy-free ice cream, sandwich cookies and ready-to-eat cookie dough"
-  ],
   "video": "",
   "ready": true,
   "book": 148,
@@ -4523,9 +4103,6 @@ window.RECIPES=[
    "Cook over medium-low heat, stirring constantly, until it coats a spoon and reaches 170°F, about 8–10 minutes. Do not boil.",
    "Stir in vanilla and salt. Cool quickly over ice, then refrigerate at least 4 hours.",
    "Churn in an ice cream maker for 20–30 minutes. Serve soft or freeze for 2–4 hours for firmer scoops."
-  ],
-  "shop": [
-   "Whole Foods Market · unsweetened coconut cream, eggs and sweetener"
   ],
   "video": "",
   "ready": true,
@@ -4559,9 +4136,6 @@ window.RECIPES=[
    "Mix the starch with the cold water and stir it in. Cook on low, stirring continuously, for about 3–5 minutes, until it coats a spoon and reaches 165–170°F. Do not boil.",
    "Stir in vanilla. Cool over ice and refrigerate for at least 4 hours. Fill the Creami pint below the maximum line and freeze level for 24 hours.",
    "Process on Ice Cream or Gelato. If crumbly, add 1–2 tbsp oat milk and use Re-Spin."
-  ],
-  "shop": [
-   "Whole Foods Market · oat milk, eggs, tapioca starch and coconut sugar"
   ],
   "video": "",
   "ready": true,
@@ -4599,10 +4173,6 @@ window.RECIPES=[
    "Stir in flour, cocoa and salt. Fold in the chocolate. Spread the thick batter in the pan.",
    "Bake 22–30 minutes, until the center is set and a tester shows moist crumbs without wet batter. Cool, cut into small pieces and serve with scoops of ice cream."
   ],
-  "shop": [
-   "Lotte Plaza Market · Japanese sweet potato",
-   "Whole Foods Market · peanut butter and brownie ingredients"
-  ],
   "video": "",
   "ready": true,
   "book": 151
@@ -4633,10 +4203,6 @@ window.RECIPES=[
    "Stir in the sweetener, applesauce and vanilla. Spread in a thin layer in a small parchment-lined pan.",
    "Bake for 15–20 minutes, until the center is set. Cool completely, break into small chunks and freeze before folding into ice cream."
   ],
-  "shop": [
-   "MOM’s Organic Market · almond flour and applesauce",
-   "Bob’s Red Mill · oat flour"
-  ],
   "video": "",
   "ready": true,
   "book": 153
@@ -4664,9 +4230,6 @@ window.RECIPES=[
    "Simmer the berries with the sweetener and lemon juice for 5–10 minutes, mashing as they soften.",
    "Remove from the heat and stir in the chia. Let stand until the juices thicken, about 10 minutes.",
    "Cool completely and chill before swirling into ice cream."
-  ],
-  "shop": [
-   "Trader Joe’s · berries, chia, maple syrup and lemon"
   ],
   "video": "",
   "ready": true,
@@ -4699,9 +4262,6 @@ window.RECIPES=[
    "Cook over medium-low heat for 5–7 minutes, stirring constantly, until the texture resembles a light pudding.",
    "Cool over ice. Refrigerate at least 4 hours or overnight. Churn for 20–30 minutes, then freeze for 2–4 hours before scooping."
   ],
-  "shop": [
-   "Whole Foods Market · oat milk, canned coconut milk and arrowroot"
-  ],
   "video": "",
   "ready": true,
   "book": 155
@@ -4731,9 +4291,6 @@ window.RECIPES=[
    "Blend the yogurt, protein powder, sweetener, vanilla and salt. Add the optional coconut cream or banana for more body.",
    "Add just enough milk to keep the blades moving. Blend until completely smooth.",
    "Transfer to a freezer-safe container. Freeze for 2–3 hours, then rest for 5–10 minutes before scooping."
-  ],
-  "shop": [
-   "Whole Foods Market · plain coconut yogurt, vanilla and maple syrup"
   ],
   "video": "",
   "ready": true,
